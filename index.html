@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="img/yulia-profile.webp">
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body id="top">
 
@@ -25,16 +25,12 @@
       </span>
     </a>
 
-    <div class="page-tabs" aria-label="Разделы сайта">
-      <a href="index.html" class="page-tab active">Дело № 2027</a>
-      <a href="reforma.html" class="page-tab">Re'Форма</a>
+    <div class="prog-switch" aria-label="Выбор программы">
+      <a href="index.html" class="prog-tab active">ДЕЛО № 2027</a>
+      <a href="reforma.html" class="prog-tab">RE'ФОРМА</a>
     </div>
 
     <nav class="menu" id="menu" aria-label="Навигация">
-      <div class="menu-pages">
-        <a href="index.html" class="page-tab active">Дело № 2027</a>
-        <a href="reforma.html" class="page-tab">Re'Форма</a>
-      </div>
       <a href="#origin">Об интенсиве</a>
       <a href="#who">Для кого</a>
       <a href="#topics">Программа</a>
@@ -42,18 +38,17 @@
       <a href="#reviews">Отзывы</a>
       <a href="#about">О Юлии</a>
       <a href="#contacts">Контакты</a>
+      <a href="reforma.html">RE'ФОРМА</a>
     </nav>
 
-    <div class="nav-actions">
-      <a href="#prices" class="btn btn-red nav-cta">Билеты</a>
-      <button class="burger" id="burger" type="button" aria-label="Открыть меню">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-    </div>
+    <a href="#prices" class="nav-cta">Билеты</a>
+    <button class="burger" id="burger" type="button" aria-label="Открыть меню">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
   </div>
 </header>
 
-<!-- 1. ПЕРВЫЙ ЭКРАН: ИДЕНТИЧЕН МАКЕТУ ВИЗИТКИ (НЕ ТРОГАЕМ, МЯГКИЙ ГРАДИЕНТ ВНИЗ) -->
+<!-- 1. HERO «ВИЗИТКА» (БЕЗ ИЗМЕНЕНИЙ + МЯГКИЙ ВЫХОД) -->
 <section class="card-hero" id="delo">
   <div class="card-top-band">
     <div class="wrap">
@@ -67,12 +62,12 @@
 
       <div class="card-stage">
         <div class="card-left">
-          <h1 class="card-q">
+          <p class="card-q">
             Как выбрать, чего я<br>
             <span class="hl">истинно хочу,</span><br>
             прежде чем сделать<br>
             из этого цель на год?
-          </h1>
+          </p>
 
           <div class="card-plaque-box">
             <div class="card-plaque-bg">ДЕЛО<br><span class="num-prefix">№</span>2027</div>
@@ -81,164 +76,160 @@
         </div>
 
         <div class="card-right">
-          <img src="img/yulia-profile.webp" width="785" height="1112" alt="Юлия Васильева – Предновогодний интенсив ДЕЛО № 2027">
+          <img src="img/yulia-profile.webp" width="900" height="1064" alt="Юлия Васильева">
         </div>
       </div>
     </div>
   </div>
 
   <div class="card-bottom-band">
-    <div class="wrap">
-      <div class="card-cols">
-        <div>
-          <p class="card-text-main">Предновогодний интенсив о природе желаний и целей, личных амбициях и проектировании будущего. О том, как различать собственные и заимствованные желания, обнаруживать ещё не реализованные возможности и спроектировать следующий год в соответствии со своей природой и потенциалом.</p>
-          <p class="card-text-accent">Для тех, кто хочет легко и радостно добиться максимального результата, напитаться энергией и точно принимать решения.</p>
+    <div class="wrap card-cols">
+      <div>
+        <p class="card-text-main">Предновогодний интенсив о природе желаний и целей, личных амбициях и проектировании будущего. О том, как различать собственные и заимствованные желания, обнаруживать ещё не реализованные возможности и спроектировать следующий год в соответствии со своей природой и потенциалом.</p>
+        <p class="card-text-accent">Для тех, кто хочет легко и радостно добиться максимального результата, напитаться энергией и точно принимать решения.</p>
+      </div>
+      <div class="card-vsep" aria-hidden="true"></div>
+      <div class="card-right-col">
+        <div class="card-author-line">
+          <strong>Юлия Васильева</strong>
+          <span>Предприниматель, стратег-наставник, спикер, исследователь личности в бизнесе</span>
         </div>
-
-        <div class="card-vsep" aria-hidden="true"></div>
-
-        <div class="card-right-col">
-          <div class="card-author-line">
-            <strong>Юлия Васильева</strong>
-            <span>Предприниматель, стратег-наставник, спикер, исследователь личности в бизнесе</span>
-          </div>
-
-          <div class="card-btns">
-            <a href="#topics" class="btn btn-outline">Программа</a>
-            <a href="#prices" class="btn btn-red">Билеты</a>
-          </div>
+        <div class="card-btns">
+          <a href="#topics" class="btn btn-outline">Программа</a>
+          <a href="#prices" class="btn btn-burgundy">Билеты</a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ЛЕНТА-ПЕРЕХОД (REF 2) -->
+<!-- ЛЕНТА (КАК В РЕФЕРЕНСЕ PRO BRAND) -->
 <div class="tape-band" aria-hidden="true">
   <div class="tape-track">
-    <span>ДЕЛО № 2027 <i>✺</i> ИСКУССТВО РАСПОЗНАВАТЬ СВОЁ <i>✺</i> 25 ДЕКАБРЯ <i>✺</i> ОДИН ДЕНЬ ЗА ГОРОДОМ <i>✺</i></span>
-    <span>ДЕЛО № 2027 <i>✺</i> ИСКУССТВО РАСПОЗНАВАТЬ СВОЁ <i>✺</i> 25 ДЕКАБРЯ <i>✺</i> ОДИН ДЕНЬ ЗА ГОРОДОМ <i>✺</i></span>
+    <span>ДЕЛО № 2027 <i>/</i> ИСКУССТВО РАСПОЗНАВАТЬ СВОЁ <i>/</i> 25 ДЕКАБРЯ <i>/</i> ОДИН ДЕНЬ ЗА ГОРОДОМ <i>/</i> ЮЛИЯ ВАСИЛЬЕВА</span>
+    <span>ДЕЛО № 2027 <i>/</i> ИСКУССТВО РАСПОЗНАВАТЬ СВОЁ <i>/</i> 25 ДЕКАБРЯ <i>/</i> ОДИН ДЕНЬ ЗА ГОРОДОМ <i>/</i> ЮЛИЯ ВАСИЛЬЕВА</span>
   </div>
 </div>
 
-<!-- 2. ИСТОРИЯ ИНТЕНСИВА: ПОЛАРОИДЫ + ПУНКТИРНАЯ ТРАЕКТОРИЯ + ОДИН ЦЕЛЬНЫЙ БЛОК -->
+<!-- 2. ИСТОРИЯ ИНТЕНСИВА (ТОЧНАЯ ВЁРСТКА REF 2 PRO BRAND: СВОБОДНЫЙ ТЕКСТ + ПУНКТИРНАЯ ЛИНИЯ + ЖИВЫЕ ЦВЕТНЫЕ ПОЛАРОИДЫ) -->
 <section class="origin-sec" id="origin">
-  <svg class="origin-path-svg" viewBox="0 0 1440 620" fill="none" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M -40 120 C 320 20, 480 460, 860 220 C 1140 40, 1280 520, 1490 360" stroke="#840016" stroke-width="2" stroke-dasharray="7 7"/>
+  <svg class="origin-svg" viewBox="0 0 1440 760" fill="none" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M 180 -10 C 420 120, 980 60, 1020 260 C 1060 460, 260 360, 360 580 C 440 730, 860 690, 1180 770" stroke="#840016" stroke-width="1.8" stroke-dasharray="6 7"/>
   </svg>
   <div class="wrap">
+    <div class="ed-top-bar rv">
+      <span>История создания</span>
+      <span class="accent">25 декабря · За городом</span>
+    </div>
+
     <div class="sec-head rv">
-      <div>
-        <div class="sec-kicker">✺ История</div>
-        <h2 class="sec-title">Как <span class="oval-word">родился<svg viewBox="0 0 220 68"><ellipse cx="110" cy="34" rx="104" ry="27" transform="rotate(-1.8 110 34)"/></svg></span> <span class="red">этот интенсив</span></h2>
-      </div>
-      <div class="ed-stat">
+      <h2 class="sec-title">Как <span class="oval-word">родился<svg viewBox="0 0 220 68"><ellipse cx="110" cy="34" rx="104" ry="27" transform="rotate(-1.5 110 34)"/></svg></span><br><span class="red">этот интенсив</span></h2>
+      <div class="ed-big-num">
         <strong>20+</strong>
-        <span>лет в исследовании природы человека и психики</span>
+        <span>лет в фокусе – природа человека и психики</span>
       </div>
     </div>
 
-    <div class="origin-grid">
-      <div class="polaroid-stack rv">
-        <figure class="pol pol-a">
-          <img src="img/yulia-moon.webp" width="1200" height="1456" alt="Ясность в руках – Юлия Васильева" loading="lazy">
-          <figcaption class="pol-cap">Ясность <i>01</i></figcaption>
-        </figure>
-        <figure class="pol pol-b">
-          <img src="img/yulia-lamp.webp" width="768" height="905" alt="Точка фокуса – Юлия Васильева" loading="lazy">
-          <figcaption class="pol-cap">Фокус <i>02</i></figcaption>
-        </figure>
+    <div class="pb-flow">
+      <div class="pb-row rv">
+        <div class="pb-text">
+          <p>Более 20 лет в фокусе моего внимания находится <strong>природа человека</strong>, возможности нашей психики и то, как мы создаём результаты собственной жизни.</p>
+          <p>И меня по-прежнему очень увлекает исследование того, сколько всего в нас заложено природой и какую часть из этого мы успеваем реализовать в течение жизни.</p>
+        </div>
+        <div class="pb-pol">
+          <figure class="pol pol-r">
+            <img src="img/yulia-lamp.webp" width="768" height="905" alt="Юлия Васильева у лампы" loading="lazy">
+            <figcaption class="pol-cap">Фокус <i>01</i></figcaption>
+          </figure>
+        </div>
       </div>
 
-      <div class="origin-box rv">
-        <p>Более 20 лет в фокусе моего внимания находится <strong>природа человека</strong>, возможности нашей психики и то, как мы создаём результаты собственной жизни.</p>
-        <p>И меня по-прежнему очень увлекает исследование того, сколько всего в нас заложено природой и какую часть из этого мы успеваем <strong>реализовать в течение жизни</strong>.</p>
-        <p>В преддверии Нового года, когда принято подводить итоги, загадывать желания и ставить цели, предлагаю уделить один день исследованию <strong>самого автора этих желаний</strong>.</p>
-        <div class="origin-closing">
-          <p>«А заодно выяснить, действительно ли он их автор :)»</p>
-          <span>Юлия Васильева</span>
+      <div class="pb-row pb-row-flip rv">
+        <div class="pb-pol">
+          <figure class="pol pol-l">
+            <img src="img/yulia-moon.webp" width="1200" height="1456" alt="Ясность – Юлия Васильева" loading="lazy">
+            <figcaption class="pol-cap">Ясность <i>02</i></figcaption>
+          </figure>
+        </div>
+        <div class="pb-text">
+          <p>В преддверии Нового года, когда принято подводить итоги, загадывать желания и ставить цели, предлагаю уделить один день исследованию <strong>самого автора этих желаний</strong>.</p>
+          <div class="pb-sign">
+            <q>А заодно выяснить, действительно ли он их автор :)</q>
+            <span>Юлия Васильева</span>
+          </div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ГРАДИЕНТНЫЙ ФОТО-ПЕРЕХОД В СИНИЙ БЛОК IMPERIAL BLUE (REF 1) -->
-<div class="photo-bridge" style="--from:var(--paper);--to:var(--blue)">
-  <img class="bridge-bg" src="img/hall-imperial.webp" width="1400" height="933" alt="Сильная аудитория – событие Юлии Васильевой" loading="lazy">
-  <div class="bridge-tint"></div>
-  <div class="wrap bridge-inner">
-    <div class="rv">
-      <div class="bridge-kicker">Предновогодний интенсив · 25 декабря</div>
-      <div class="bridge-title">Для тех, кто выбирает не заимствованное, а своё</div>
-    </div>
-    <div class="bridge-num rv">
-      25 / 12
-      <span>Один день за городом и онлайн</span>
-    </div>
-  </div>
-</div>
-
-<!-- 3. КОМУ АКТУАЛЕН: НА ГЛУБОКОМ СИНЕМ IMPERIAL BLUE #001D51 С ЦВЕТНЫМ КАДРОМ -->
-<section class="surf-blue" id="who">
+<!-- 3. ДЛЯ КОГО (ТОЧНАЯ ВЁРСТКА REF 3 WHO IS MAISON MARGIELA?: ШИРОКОЕ ЖИВОЕ ФОТО + ПОЛОСА МЕТАДАННЫХ + ПОРТРЕТ И ОТКРЫТЫЕ СТРОКИ) -->
+<section class="blend-p-to-w" id="who">
   <div class="wrap">
-    <div class="who-split">
-      <div class="who-aside rv">
-        <div>
-          <div class="sec-kicker">✺ Кому подойдёт</div>
-          <h2 class="sec-title">Интенсив может быть <span class="oval-word">актуален<svg viewBox="0 0 240 68"><ellipse cx="120" cy="34" rx="114" ry="27" transform="rotate(-1.5 120 34)"/></svg></span> <span class="note">(а может и нет :))</span><br>для людей с запросом</h2>
-        </div>
+    <div class="ed-top-bar rv">
+      <span>Кому подойдёт</span>
+      <span>(01 – 07)</span>
+    </div>
 
-        <figure class="who-frame">
-          <img src="img/yulia-door.webp" width="1086" height="1555" alt="Юлия Васильева – путь к своим целям" loading="lazy">
-          <figcaption class="who-frame-cap">И, конечно, для тех, кому хочется <strong>с удовольствием провести день за городом</strong>, напитаться энергией и решить, чему посвятить 2027 год.</figcaption>
-        </figure>
+    <div class="sec-head rv">
+      <h2 class="sec-title">
+        Интенсив может быть <span class="oval-word">актуален<svg viewBox="0 0 240 68"><ellipse cx="120" cy="34" rx="114" ry="27" transform="rotate(-1 120 34)"/></svg></span>
+        для людей с запросом
+        <span class="note">(а может и нет :))</span>
+      </h2>
+      <p class="sec-aside">Для предпринимателей, руководителей и сильных практиков, которым важна точность выбора, масштаб и удовольствие от пути в 2027 году.</p>
+    </div>
 
-        <div>
-          <a href="#prices" class="btn btn-red">Билеты</a>
+    <div class="wide-strip rv">
+      <img src="img/reforma-crowd.webp" width="1400" height="933" alt="Живой зал на встрече Юлии Васильевой" loading="lazy">
+    </div>
+
+    <div class="meta-strip rv">
+      <div class="meta-col"><small>Формат</small><span>За городом<br>и онлайн</span></div>
+      <div class="meta-col"><small>Дата</small><span>25 декабря<br>один день</span></div>
+      <div class="meta-col"><small>Ведущая</small><span>Юлия<br>Васильева</span></div>
+      <div class="meta-icons">
+        <a class="meta-circle" href="https://telegram.me/vasileva_ju" target="_blank" rel="noopener">TG</a>
+        <a class="meta-circle" href="https://max.ru/u/f9LHodD0cOIo8VGV1ufnh3Lr8_F0NnQhURHJJojdNkw_Ukuy5zbgOLIde1A" target="_blank" rel="noopener">MAX</a>
+      </div>
+    </div>
+
+    <div class="margiela-spread rv">
+      <div class="m-portrait-col">
+        <img src="img/yulia-door.webp" width="1086" height="1524" alt="Юлия Васильева" loading="lazy">
+        <div class="m-portrait-meta">
+          <span>Живой разговор без шаблонов за городом</span>
+          <strong>25 / 12</strong>
         </div>
       </div>
 
-      <div class="who-list-box rv">
-        <ul class="who-list">
-          <li>На более <strong>глубинную игру</strong> с жизнью.</li>
-          <li>На достижение личных и профессиональных целей <strong>нового уровня</strong>.</li>
-          <li>На понимание <strong>собственной природы</strong>, способностей и потенциала.</li>
-          <li>На обнаружение <strong>новых возможностей</strong> для самореализации.</li>
-          <li>На <strong>точность</strong> в выборе целей и принятии решений.</li>
-          <li>На получение максимального результата с <strong>удовольствием от самого процесса</strong> его достижения.</li>
-          <li>На <strong>цельную, счастливую</strong> и радостную жизнь.</li>
+      <div>
+        <ul class="hair-list">
+          <li><span class="idx">01</span><span>На более <strong>глубинную игру</strong> с жизнью.</span></li>
+          <li><span class="idx">02</span><span>На достижение личных и профессиональных целей <strong>нового уровня</strong>.</span></li>
+          <li><span class="idx">03</span><span>На понимание <strong>собственной природы</strong>, способностей и потенциала.</span></li>
+          <li><span class="idx">04</span><span>На обнаружение <strong>новых возможностей</strong> для самореализации.</span></li>
+          <li><span class="idx">05</span><span>На <strong>точность</strong> в выборе целей и принятии решений.</span></li>
+          <li><span class="idx">06</span><span>На получение максимального результата с <strong>удовольствием от самого процесса</strong> его достижения.</span></li>
+          <li><span class="idx">07</span><span>На <strong>цельную, счастливую</strong> и радостную жизнь.</span></li>
         </ul>
+        <p class="hair-list-note">И, конечно, для тех, кому хочется с удовольствием провести день за городом, напитаться энергией и решить, чему посвятить 2027 год.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ГРАДИЕНТНЫЙ ФОТО-ПЕРЕХОД ИЗ СИНЕГО В БЕЛЫЙ (ЗАКАТ НАД ОЗЕРОМ) -->
-<div class="photo-bridge" style="--from:var(--blue);--to:var(--white)">
-  <img class="bridge-bg" src="img/blue-horizon.webp" width="1024" height="576" alt="Загородное пространство и тишина" loading="lazy">
-  <div class="bridge-tint" style="background:linear-gradient(180deg,rgba(0,29,81,.42) 0%,rgba(8,8,10,.36) 100%)"></div>
-  <div class="wrap bridge-inner">
-    <div class="rv">
-      <div class="bridge-kicker">Программа дня</div>
-      <div class="bridge-title">Семь вопросов, с которых начинается честный разговор с собой</div>
-    </div>
-    <div class="bridge-num rv">
-      07
-      <span>Ключевых тем глубокого разбора</span>
-    </div>
-  </div>
-</div>
-
-<!-- 4. ПРОГРАММА ДНЯ: РЕДАКТОРСКАЯ СЕТКА С ТОНКИМИ ЛИНИЯМИ И ЦВЕТНЫМИ КАДРАМИ (REF 1 SERVICES) -->
+<!-- 4. ПРОГРАММА (ТОЧНАЯ ВЁРСТКА REF 1 FLOW AGENCY «SERVICES»: ЧИСТАЯ ЖУРНАЛЬНАЯ СЕТКА БЕЗ СКРУГЛЕНИЙ И ФИЛЬТРОВ) -->
 <section class="surf-white" id="topics">
   <div class="wrap">
+    <div class="ed-top-bar rv">
+      <span>Программа интенсива</span>
+      <span class="accent">7 ключевых вопросов</span>
+    </div>
+
     <div class="sec-head rv">
-      <div>
-        <div class="sec-kicker">✺ Программа</div>
-        <h2 class="sec-title">О чём <span class="oval-word">поговорим<svg viewBox="0 0 260 68"><ellipse cx="130" cy="34" rx="122" ry="27" transform="rotate(-1.2 130 34)"/></svg></span> и <span class="red">что будем исследовать</span></h2>
-      </div>
-      <p class="sec-sub">Последовательный маршрут от природы собственных желаний к точному плану вашего 2027 года.</p>
+      <h2 class="sec-title">О чём <span class="oval-word">поговорим<svg viewBox="0 0 280 68"><ellipse cx="140" cy="34" rx="132" ry="27" transform="rotate(-1.2 140 34)"/></svg></span><br>и <span class="red">что будем исследовать</span></h2>
+      <p class="sec-aside">Последовательный маршрут от природы собственных желаний к ясному плану 2027 года.</p>
     </div>
 
     <div class="ed-grid rv">
@@ -250,9 +241,9 @@
         </div>
       </article>
 
-      <article class="ed-cell ed-photo">
-        <img src="img/yulia-up-blue.webp" width="1200" height="800" alt="Взгляд на масштаб – Юлия Васильева" loading="lazy">
-      </article>
+      <div class="ed-cell ed-photo">
+        <img src="img/yulia-up.webp" width="1200" height="800" alt="Юлия Васильева" loading="lazy">
+      </div>
 
       <article class="ed-cell">
         <div class="ed-idx"><span>(02)</span><span>↗</span></div>
@@ -286,7 +277,7 @@
         </div>
       </article>
 
-      <article class="ed-cell">
+      <article class="ed-cell tint-red">
         <div class="ed-idx"><span>(06)</span><span>↗</span></div>
         <div>
           <h3>Синергия сфер жизни. Возможна когда?</h3>
@@ -294,107 +285,122 @@
         </div>
       </article>
 
-      <article class="ed-cell tint-red ed-span2">
-        <div style="flex:1;min-width:260px">
-          <div class="ed-idx" style="margin-bottom:10px"><span>(07 · ИТОГ ДНЯ)</span><span>✺</span></div>
-          <h3 style="font-size:22px">Дело 2027</h3>
-          <p style="margin-top:8px">Чему я хочу посвятить следующий год и какие условия для этого мне предстоит создать.</p>
+      <div class="ed-cell ed-photo">
+        <img src="img/yulia-studio.webp" width="1066" height="1600" alt="Юлия Васильева" loading="lazy">
+      </div>
+
+      <article class="ed-cell">
+        <div class="ed-idx"><span>(07)</span><span>↗</span></div>
+        <div>
+          <h3>Дело 2027</h3>
+          <p>Чему я хочу посвятить следующий год и какие условия для этого мне предстоит создать.</p>
         </div>
-        <a href="#prices" class="btn btn-white">Выбрать билет</a>
       </article>
     </div>
   </div>
 </section>
 
-<!-- 5. ЭФФЕКТ, РЕЗУЛЬТАТ И КАК ПРОВЕДЁМ ДЕНЬ (ГРАФИТ #282A2E) -->
-<section class="surf-graphite" id="results" style="background:linear-gradient(180deg,var(--white) 0%,var(--graphite) 90px,var(--graphite) calc(100% - 90px),var(--paper) 100%);padding:clamp(96px,10vw,130px) 0">
+<!-- 5. ЭФФЕКТ И РЕЗУЛЬТАТ (ТОЧНАЯ ВЁРСТКА REF 1 FLOW: БОЛЬШАЯ ЦИФРА + ЧИСТЫЕ СТРОКИ + ЖИВОЕ ПОЛНОЭКРАННОЕ ФОТО С ГРАДИЕНТНЫМ ПЕРЕХОДОМ) -->
+<section class="blend-w-to-p" id="results" style="padding-bottom:0">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div>
-        <div class="sec-kicker">✺ Эффект и результат</div>
-        <h2 class="sec-title">Когда вы начинаете распознавать своё</h2>
-      </div>
-      <p class="sec-sub">Что меняется в жизни и с чем конкретно вы выходите после одного дня интенсива.</p>
+    <div class="ed-top-bar rv">
+      <span>Эффект и результат</span>
+      <span class="accent">После одного дня</span>
     </div>
 
-    <div class="anchor-grid">
-      <div class="panel-box panel-light rv">
-        <h3>А вообще, что происходит, когда вы начинаете распознавать своё?</h3>
-        <ul class="sq-list">
-          <li>Становятся более очевидными <strong>причинно-следственные связи</strong> происходящего в вашей жизни.</li>
-          <li>Формируются <strong>более существенные цели</strong>.</li>
-          <li>Обнаруживаются ранее <strong>незамеченные возможности</strong>.</li>
-          <li>Повышается <strong>точность принимаемых решений</strong>.</li>
-          <li>Возрастает <strong>удовлетворённость жизнью</strong> и профессиональной деятельностью.</li>
-          <li>Появляется <strong>больше энергии</strong> на реализацию задуманного.</li>
-          <li>Жизнь становится <strong>более цельной</strong>.</li>
-        </ul>
-        <p class="anchor-note">И много всего приятного, неожиданного :)</p>
+    <div class="flow-two rv">
+      <div class="flow-stat-block">
+        <h2 class="sec-title" style="font-size:clamp(26px,3.6vw,44px);margin-bottom:24px">А вообще, что происходит, когда вы <span class="red">распознаёте своё?</span></h2>
+        <strong>07</strong>
+        <span>ключевых сдвигов в ясности решений, энергии и цельности жизни.</span>
+        <p class="flow-stat-note">И много всего приятного, неожиданного :)</p>
       </div>
 
-      <div class="res-col rv">
-        <div class="panel-box panel-burgundy">
-          <h3>Что в результате?</h3>
-          <ul class="sq-list">
-            <li>Сверите свои желания и цели с собственной природой, актуальными потребностями и возможностями.</li>
-            <li>Обнаружите, что ещё можете реализовать, опираясь на свои способности и накопленный опыт.</li>
-            <li>Определите личные и профессиональные приоритеты на 2027 год.</li>
-            <li>Примете решения относительно того, чему посвятить следующий год, что продолжить, а что целесообразно завершить.</li>
-            <li>Наметите первые действия для реализации задуманного.</li>
-          </ul>
-        </div>
+      <ul class="hair-list">
+        <li><span class="idx">01</span><span>Становятся более очевидными <strong>причинно-следственные связи</strong> происходящего в вашей жизни.</span></li>
+        <li><span class="idx">02</span><span>Формируются <strong>более существенные цели</strong>.</span></li>
+        <li><span class="idx">03</span><span>Обнаруживаются ранее <strong>незамеченные возможности</strong>.</span></li>
+        <li><span class="idx">04</span><span>Повышается <strong>точность принимаемых решений</strong>.</span></li>
+        <li><span class="idx">05</span><span>Возрастает <strong>удовлетворённость жизнью</strong> и профессиональной деятельностью.</span></li>
+        <li><span class="idx">06</span><span>Появляется <strong>больше энергии</strong> на реализацию задуманного.</span></li>
+        <li><span class="idx">07</span><span>Жизнь становится <strong>более цельной</strong>.</span></li>
+      </ul>
+    </div>
 
-        <div class="panel-box panel-light" style="overflow:hidden">
-          <div class="day-photo-top"><img src="img/blue-horizon.webp" width="1024" height="576" alt="День за городом" loading="lazy"></div>
-          <h3>Как будем проводить этот день</h3>
-          <p style="font-size:15px;line-height:1.62;color:var(--ink2);margin-bottom:10px"><strong>Мы уедем за город.</strong> Мне хочется соединить в этом дне всё, что я сама очень люблю: красивое пространство, природу, вкусную еду, интересных людей, интеллектуальное удовольствие от общения и исследования себя.</p>
-          <p style="font-size:15px;font-weight:600;color:var(--red)">И, конечно, предвкушение Нового года.</p>
-        </div>
-
-        <div class="panel-box panel-border">
-          <div style="font-family:'Manrope',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#B8CFF5;margin-bottom:8px">Честное предупреждение!</div>
-          <h3 style="color:#fff;margin-bottom:10px">Как определить, нужно ли вам на интенсив?</h3>
-          <p style="font-size:14.5px;line-height:1.58;color:rgba(255,255,255,.86);margin-bottom:16px">По <strong>отклику в теле</strong> на данное описание. Впрочем, о том, насколько точно мы умеем распознавать этот отклик и с чем его иногда путаем, мы тоже поговорим :)</p>
-          <a href="#prices" class="btn btn-red">Билеты</a>
-        </div>
+    <div class="flow-sub-sep rv">
+      <div class="sec-head" style="margin-bottom:24px">
+        <h2 class="sec-title" style="font-size:clamp(28px,4vw,52px)">Что <span class="red">в результате?</span></h2>
+        <p class="sec-aside">Конкретная опора и первые решения для вашего 2027 года.</p>
       </div>
+
+      <div class="cases-rows">
+        <div class="case-row"><span class="c-i">01</span><span>Сверите свои желания и цели с собственной природой, актуальными потребностями и возможностями.</span><span class="c-a">↗</span></div>
+        <div class="case-row"><span class="c-i">02</span><span>Обнаружите, что ещё можете реализовать, опираясь на свои способности и накопленный опыт.</span><span class="c-a">↗</span></div>
+        <div class="case-row"><span class="c-i">03</span><span>Определите личные и профессиональные приоритеты на 2027 год.</span><span class="c-a">↗</span></div>
+        <div class="case-row"><span class="c-i">04</span><span>Примете решения относительно того, чему посвятить следующий год, что продолжить, а что целесообразно завершить.</span><span class="c-a">↗</span></div>
+        <div class="case-row"><span class="c-i">05</span><span>Наметите первые действия для реализации задуманного.</span><span class="c-a">↗</span></div>
+      </div>
+
+      <div class="warn-line">
+        <div>
+          <small>Честное предупреждение</small>
+          <h3>Как определить, нужно ли вам на интенсив?</h3>
+        </div>
+        <p>По отклику в теле на данное описание. Впрочем, о том, насколько точно мы умеем распознавать этот отклик и с чем его иногда путаем, мы тоже поговорим :)</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ЖИВОЙ ФОТО-ПЕРЕХОД В БЛОК ТАРИФОВ (БЕЗ ФИЛЬТРОВ – КАК «GET MORE & BETTER» В REF 1) -->
+  <div class="photo-horizon" style="--from:var(--paper);--to:var(--paper);margin-top:clamp(34px,4.5vw,58px)">
+    <img class="bg" src="img/altai.webp" width="1400" height="933" alt="Природа и простор – один день за городом" loading="lazy">
+    <div class="photo-horizon-bottom"></div>
+    <div class="wrap horizon-inner">
+      <div class="rv">
+        <div class="horizon-kicker">25 декабря · Как будем проводить этот день</div>
+        <div class="horizon-title">Мы уедем за город</div>
+      </div>
+      <p class="horizon-note rv">Мне хочется соединить в этом дне всё, что я сама очень люблю. Красивое пространство, природу, вкусную еду, интересных людей, интеллектуальное удовольствие от общения и исследования себя. И, конечно, предвкушение Нового года.</p>
     </div>
   </div>
 </section>
 
-<!-- 6. ТАРИФЫ (ТРИО ПАЛИТРЫ: БЕЛЫЙ / SCEPTRE RED #840016 / IMPERIAL BLUE #001D51) -->
+<!-- 6. ТАРИФЫ (АРХИТЕКТУРНЫЕ КОЛОНКИ В ЦВЕТАХ PANTONE – БЕЗ СКРУГЛЕНИЙ И ТЕНЕЙ) -->
 <section class="surf-paper" id="prices">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div>
-        <div class="sec-kicker">✺ Участие 25 декабря</div>
-        <h2 class="sec-title">Тарифы <span class="red">и билеты</span></h2>
-      </div>
+    <div class="ed-top-bar rv">
+      <span>Участие 25 декабря</span>
+      <span class="accent">3 формата</span>
     </div>
 
-    <div class="t-grid">
-      <article class="p-card white rv">
+    <div class="sec-head rv">
+      <h2 class="sec-title">Тарифы <span class="red">и билеты</span></h2>
+      <p class="sec-aside">Оформление билета открывается прямо на странице через виджет регистрации.</p>
+    </div>
+
+    <div class="p-grid rv">
+      <article class="p-col">
         <div>
-          <span class="p-pill">Дистанционно</span>
+          <div class="p-tag">01 · Дистанционно</div>
           <h3 class="p-name">Онлайн или запись</h3>
-          <p class="p-sub">Участие из любой точки мира или спокойный просмотр в удобное время</p>
+          <p class="p-desc">Участие из любой точки мира или спокойный просмотр в удобное время</p>
           <div class="p-price">22 000 ₽</div>
-          <ul class="p-ul">
+          <ul class="p-list">
             <li>Участие в интенсиве онлайн в день проведения</li>
             <li>Или полная запись всех смысловых блоков интенсива</li>
             <li>Работа со своими целями и желаниями на 2027 год</li>
           </ul>
         </div>
-        <a href="https://cbiletom.ru/widget/1/frame.php?id=15066" data-ticket="Онлайн или запись · ДЕЛО № 2027" class="btn btn-dark p-btn">Принять участие</a>
+        <a href="https://cbiletom.ru/widget/1/frame.php?id=15066" data-ticket="Онлайн или запись · ДЕЛО № 2027" class="btn btn-outline p-btn">Принять участие <span>↗</span></a>
       </article>
 
-      <article class="p-card burgundy rv">
+      <article class="p-col p-burgundy">
         <div>
-          <span class="p-pill">За городом · Основной формат</span>
+          <div class="p-tag">02 · За городом · Основной формат</div>
           <h3 class="p-name">Исследователь</h3>
-          <p class="p-sub">Полный день живой работы в красивом загородном пространстве</p>
+          <p class="p-desc">Полный день живой работы в красивом загородном пространстве</p>
           <div class="p-price">40 000 ₽</div>
-          <ul class="p-ul">
+          <ul class="p-list">
             <li>Живое участие в загородном интенсиве с Юлией Васильевой</li>
             <li>Авторские рабочие материалы для исследования</li>
             <li>Питание в течение всего дня</li>
@@ -402,116 +408,100 @@
             <li>Тёплая атмосфера и сильные люди рядом</li>
           </ul>
         </div>
-        <a href="https://cbiletom.ru/widget/1/frame.php?id=15066" data-ticket="Исследователь · ДЕЛО № 2027" class="btn btn-white p-btn">Принять участие</a>
+        <a href="https://cbiletom.ru/widget/1/frame.php?id=15066" data-ticket="Исследователь · ДЕЛО № 2027" class="btn btn-white-flat p-btn">Принять участие <span>↗</span></a>
       </article>
 
-      <article class="p-card blue-c rv">
+      <article class="p-col p-blue">
         <div>
-          <span class="p-pill">Персональная глубина</span>
+          <div class="p-tag">03 · Персональная глубина</div>
           <h3 class="p-name">Наблюдатель</h3>
-          <p class="p-sub">Максимальный формат с личной консультацией Юлии и загородным отдыхом</p>
+          <p class="p-desc">Максимальный формат с личной консультацией Юлии и загородным отдыхом</p>
           <div class="p-price">80 000 ₽</div>
-          <ul class="p-ul">
+          <ul class="p-list">
             <li>Участие в загородном интенсиве, материалы и питание</li>
             <li>Персональная обратная связь (личная консультация Юлии)</li>
             <li>Ночь в загородном домике на территории локации</li>
             <li>Спокойный выдох и сборка решений на 2027 год</li>
           </ul>
         </div>
-        <a href="https://cbiletom.ru/widget/1/frame.php?id=15066" data-ticket="Наблюдатель · ДЕЛО № 2027" class="btn btn-white p-btn">Принять участие</a>
+        <a href="https://cbiletom.ru/widget/1/frame.php?id=15066" data-ticket="Наблюдатель · ДЕЛО № 2027" class="btn btn-white-flat p-btn">Принять участие <span>↗</span></a>
       </article>
     </div>
   </div>
 </section>
 
-<!-- 7. ОТЗЫВЫ: 5 ПОРТРЕТНЫХ ОТЗЫВОВ НА 1 МЕСТЕ + КАРУСЕЛЬ СКРИНШОТОВ -->
-<section class="surf-paper" id="reviews">
+<!-- 7. ОТЗЫВЫ (СНАЧАЛА 5 ПОРТРЕТНЫХ /dnk В СТИЛЕ MARGIELA «66», ЗАТЕМ КАРУСЕЛЬ ПЕРЕПИСОК) -->
+<section class="blend-p-to-w" id="reviews">
   <div class="wrap">
+    <div class="ed-top-bar rv">
+      <span>Репутация и опыт</span>
+      <span class="accent">/dnk + отзывы</span>
+    </div>
+
     <div class="sec-head rv">
-      <div>
-        <div class="sec-kicker">✺ Обратная связь</div>
-        <h2 class="sec-title">Отзывы <span class="red">участников и партнёров</span></h2>
-      </div>
-      <p class="sec-sub">Рекомендации предпринимателей, руководителей и участников программ Юлии Васильевой.</p>
+      <h2 class="sec-title">Отзывы <span class="red">участников и партнёров</span></h2>
+      <p class="sec-aside">Рекомендации предпринимателей, руководителей и участников программ Юлии Васильевой.</p>
     </div>
 
-    <div class="exp-top">
-      <article class="exp-card featured rv">
-        <div class="exp-head">
-          <div class="exp-who">
-            <div class="exp-ava"><img src="img/reviews/ezikeeva.webp" width="223" height="258" alt="Ольга Езикеева" loading="lazy"></div>
-            <div class="exp-meta">
-              <strong>Ольга Езикеева</strong>
-              <span>советник Губернатора Тюменской области</span>
-            </div>
-          </div>
-          <span class="exp-qmark">“</span>
+    <div class="q-featured rv">
+      <article class="q-feat-item">
+        <div class="q-mark-row">
+          <div class="q-mark" aria-hidden="true">“</div>
+          <p class="q-body">«За время работы с командой Юлии нами были заказаны и реализованы как корпоративные семинары для сотрудников, так и более масштабные городские события. Первое – качественный и основательный подход: Юля обладает уровнем насмотренности и знаний, чтобы выбрать оптимальное решение под задачу. Второе – спокойствие и основательность без суеты. И за годы знакомства Юлия сама выросла до серьёзного спикера, который глубоко разбирается в теме. Искренне рекомендую как партнёра.»</p>
         </div>
-        <p class="exp-quote">«За время работы с командой Юлии нами были заказаны и реализованы как корпоративные семинары для сотрудников, так и более масштабные городские события. Первое – качественный и основательный подход: Юля обладает уровнем насмотренности и знаний, чтобы выбрать оптимальное решение под задачу. Второе – спокойствие и основательность без суеты. И за годы знакомства Юлия сама выросла до серьёзного спикера, который глубоко разбирается в теме. Искренне рекомендую как партнёра.»</p>
+        <div class="q-foot">
+          <div class="q-person">
+            <img src="img/reviews/ezikeeva.webp" width="160" height="160" alt="Ольга Езикеева" loading="lazy">
+            <div><strong>Ольга Езикеева</strong><span>советник Губернатора Тюменской области</span></div>
+          </div>
+          <svg class="q-star" width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#840016" stroke-width="1.4" aria-hidden="true"><path d="M16 1v30M1 16h30M5.4 5.4l21.2 21.2M26.6 5.4L5.4 26.6"/></svg>
+        </div>
       </article>
 
-      <article class="exp-card blue-e rv">
-        <div class="exp-head">
-          <div class="exp-who">
-            <div class="exp-ava"><img src="img/reviews/nevidailo.webp" width="231" height="255" alt="Лариса Невидайло" loading="lazy"></div>
-            <div class="exp-meta">
-              <strong>Лариса Невидайло</strong>
-              <span>ресторатор, собственник РХ «Максим»</span>
-            </div>
-          </div>
-          <span class="exp-qmark">“</span>
+      <article class="q-feat-item">
+        <div class="q-mark-row">
+          <div class="q-mark" aria-hidden="true">“</div>
+          <p class="q-body">«Могу сказать точно – она создаёт среду для развития. Проекты видит цельно, часто задуманное опережает время, смелая в идеях и в формах реализации. Доверяю её рекомендациям по обучению для меня лично и для сотрудников команды «Максим».»</p>
         </div>
-        <p class="exp-quote">«Могу сказать точно – она создаёт среду для развития. Проекты видит цельно, часто задуманное опережает время, смелая в идеях и в формах реализации. Доверяю её рекомендациям по обучению для меня лично и для сотрудников команды «Максим».»</p>
+        <div class="q-foot">
+          <div class="q-person">
+            <img src="img/reviews/nevidailo.webp" width="160" height="160" alt="Лариса Невидайло" loading="lazy">
+            <div><strong>Лариса Невидайло</strong><span>ресторатор, собственник РХ «Максим»</span></div>
+          </div>
+          <svg class="q-star" width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#001D51" stroke-width="1.4" aria-hidden="true"><path d="M16 1v30M1 16h30M5.4 5.4l21.2 21.2M26.6 5.4L5.4 26.6"/></svg>
+        </div>
       </article>
     </div>
 
-    <div class="exp-bot">
-      <article class="exp-card rv">
-        <div class="exp-head">
-          <div class="exp-who">
-            <div class="exp-ava"><img src="img/reviews/maksimova.webp" width="595" height="667" alt="Татьяна Максимова" loading="lazy"></div>
-            <div class="exp-meta">
-              <strong>Татьяна Максимова</strong>
-              <span>собственник и руководитель Медиахолдинга «Семёрка», эксперт по личному бренду</span>
-            </div>
-          </div>
-          <span class="exp-qmark">“</span>
+    <div class="q-three rv">
+      <article class="q-tri">
+        <p>«Как точно! Вспомнилось про „каждый находит свой повод расти“, даже когда нет внешнего импульса. Спасибо за глубину и пространство, где ответы приходят сами.»</p>
+        <div class="q-person">
+          <img src="img/reviews/maksimova.webp" width="160" height="160" alt="Татьяна Максимова" loading="lazy">
+          <div><strong>Татьяна Максимова</strong><span>собственник Медиахолдинга «Семёрка»</span></div>
         </div>
-        <p class="exp-quote">«Своим временем я дорожу и не люблю чувство потерянного времени. От Юли я всегда выходила с удовлетворением: забирала в жизнь практические инструменты, знакомилась с потрясающими людьми, проверяла свои привычки. Поэтому продолжаю ходить практически на все события, которые Юля организует.»</p>
       </article>
 
-      <article class="exp-card rv">
-        <div class="exp-head">
-          <div class="exp-who">
-            <div class="exp-ava"><img src="img/reviews/ilyina.webp" width="800" height="1200" alt="Юна Ильина" loading="lazy"></div>
-            <div class="exp-meta">
-              <strong>Юна Ильина</strong>
-              <span>основатель Академии Лидеров «Катапульта», коуч топ-сообществ, UNITI</span>
-            </div>
-          </div>
-          <span class="exp-qmark">“</span>
+      <article class="q-tri">
+        <p>«Мы часто ездили к Юле на интеллектуальные квизы и игры. Впечатлило, сколько деталей продумано, насколько комфортно каждому участнику и насколько цельным ощущается её подход.»</p>
+        <div class="q-person">
+          <img src="img/reviews/ilyina.webp" width="160" height="160" alt="Юна Ильина" loading="lazy">
+          <div><strong>Юна Ильина</strong><span>основатель Академии «Катапульта»</span></div>
         </div>
-        <p class="exp-quote">«Мы часто ездили к Юле на мероприятия – знали точно, что будет качественный контент, классные люди и сильный нетворкинг. Юля всегда настраивается на человека, чувствует его и даёт обратную связь, которая про трансформацию. Она очень круто создаёт пространство изменений.»</p>
       </article>
 
-      <article class="exp-card rv">
-        <div class="exp-head">
-          <div class="exp-who">
-            <div class="exp-ava"><img src="img/reviews/korovina.webp" width="800" height="1200" alt="Анна Коровина" loading="lazy"></div>
-            <div class="exp-meta">
-              <strong>Анна Коровина</strong>
-              <span>архитектор, основатель производства «АртМорошка»</span>
-            </div>
-          </div>
-          <span class="exp-qmark">“</span>
+      <article class="q-tri">
+        <p>«Открылись глаза на всё совсем по-другому – на жизнь, на людей, на бизнес! Стала осознанно относиться к собственным решениям. У меня есть желание – значит у меня есть и ресурс его осуществить.»</p>
+        <div class="q-person">
+          <img src="img/reviews/korovina.webp" width="160" height="160" alt="Анна Коровина" loading="lazy">
+          <div><strong>Анна Коровина</strong><span>архитектор, основатель «АртМорошка»</span></div>
         </div>
-        <p class="exp-quote">«Открылись глаза на всё совсем по-другому. Всё, что где-то подсознательно чувствовала, обрело чёткое осознание. Этот формат стал началом перемен и точкой отсчёта с чистого листа – а ещё помог познакомиться с нужными людьми. Спасибо тебе огромное!»</p>
       </article>
     </div>
 
     <div class="rev-subhead-bar rv">
-      <div class="rev-subhead">Сообщения от участников</div>
-      <div class="car-controls">
+      <div class="rev-subhead">Сообщения после программ и наставничества</div>
+      <div class="car-ctrl">
         <button class="car-btn" id="car-prev" type="button" aria-label="Предыдущий отзыв">←</button>
         <span class="car-count" id="car-count">1 / 6</span>
         <button class="car-btn" id="car-next" type="button" aria-label="Следующий отзыв">→</button>
@@ -520,196 +510,194 @@
 
     <div class="shot-track rv" id="shot-track">
       <article class="shot-slide">
-        <div class="r-top"><span class="r-badge">Бизнес и чек</span></div>
-        <div class="r-shot"><img src="img/reviews/rev-1.webp" width="395" height="165" alt="Отзыв: выставила КП на сумму выше среднего чека" loading="lazy"></div>
-        <div class="r-foot">Участница личной работы</div>
+        <div class="shot-tag">Скорость перемен · 2 месяца</div>
+        <div class="shot-imgbox"><img src="img/reviews/rev-2.webp" alt="Отзыв о скорости перемен" loading="lazy"></div>
+        <div class="shot-foot"><span>После 2 месяцев работы</span><span>Реальный отзыв</span></div>
       </article>
-
-      <article class="shot-slide dark-r">
-        <div class="r-top"><span class="r-badge">Скорость перемен · 2 месяца</span></div>
-        <div class="r-shot"><img src="img/reviews/rev-2.webp" width="884" height="734" alt="Отзыв: всё решается сразу, по импульсу" loading="lazy"></div>
-        <div class="r-foot">После 2 месяцев работы</div>
+      <article class="shot-slide dark-s">
+        <div class="shot-tag">Точка сдвига</div>
+        <div class="shot-imgbox"><img src="img/reviews/rev-3.webp" alt="Отзыв о том, как сдвинулось за полтора года" loading="lazy"></div>
+        <div class="shot-foot"><span>Личная работа</span><span>Реальный отзыв</span></div>
       </article>
-
       <article class="shot-slide">
-        <div class="r-top"><span class="r-badge">Точка сдвига</span></div>
-        <div class="r-shot"><img src="img/reviews/rev-3.webp" width="846" height="317" alt="Отзыв: всё решилось раньше, чем предполагалось" loading="lazy"></div>
-        <div class="r-foot">Личная работа</div>
+        <div class="shot-tag">Чек и результат</div>
+        <div class="shot-imgbox"><img src="img/reviews/rev-1.webp" alt="Отзыв о согласовании КП выше среднего чека" loading="lazy"></div>
+        <div class="shot-foot"><span>Работа с мышлением</span><span>Реальный отзыв</span></div>
       </article>
-
+      <article class="shot-slide dark-s">
+        <div class="shot-tag">Состояние · Стресс «отлично»</div>
+        <div class="shot-imgbox"><img src="img/reviews/rev-4.webp" alt="Отзыв о состоянии и замере стресса" loading="lazy"></div>
+        <div class="shot-foot"><span>Сопровождение</span><span>Реальный отзыв</span></div>
+      </article>
       <article class="shot-slide">
-        <div class="r-top"><span class="r-badge">Состояние и ресурс</span></div>
-        <div class="r-shot"><img src="img/reviews/rev-4.webp" width="379" height="191" alt="Отзыв: уровень стресса на показателе отлично" loading="lazy"></div>
-        <div class="r-foot">Обратная связь в процессе работы</div>
+        <div class="shot-tag">Возвращение к себе</div>
+        <div class="shot-imgbox"><img src="img/reviews/rev-5.webp" alt="Отзыв о выборе себя" loading="lazy"></div>
+        <div class="shot-foot"><span>Программа Юлии</span><span>Реальный отзыв</span></div>
       </article>
-
-      <article class="shot-slide">
-        <div class="r-top"><span class="r-badge">Выбор себя</span></div>
-        <div class="r-shot"><img src="img/reviews/rev-5.webp" width="399" height="248" alt="Отзыв: возвращаться к себе и выбирать себя" loading="lazy"></div>
-        <div class="r-foot">Участница наставничества</div>
-      </article>
-
-      <article class="shot-slide dark-r">
-        <div class="r-top"><span class="r-badge">Точка «до и после»</span></div>
-        <div class="r-shot"><img src="img/reviews/rev-6.webp" width="397" height="304" alt="Отзыв: полагаться нужно в первую очередь на себя" loading="lazy"></div>
-        <div class="r-foot">После прохождения личной работы с Юлией</div>
+      <article class="shot-slide dark-s">
+        <div class="shot-tag">Опора на себя</div>
+        <div class="shot-imgbox"><img src="img/reviews/rev-6.webp" alt="Отзыв – два разных человека" loading="lazy"></div>
+        <div class="shot-foot"><span>Личная стратегия</span><span>Реальный отзыв</span></div>
       </article>
     </div>
     <div class="car-dots" id="car-dots" aria-label="Переключение отзывов"></div>
   </div>
 </section>
 
-<!-- 8. О ЮЛИИ НА БОРДОВОМ SCEPTRE RED #840016 (В ДУХЕ FOUNDER ИЗ REF 1, ПЛАВНЫЕ ГРАДИЕНТЫ) -->
-<section class="about-blend" id="about">
+<!-- 8. ОБ АВТОРЕ (ТОЧНАЯ ВЁРСТКА REF 1 FOUNDER + REF 3 THE MAN: НАТУРАЛЬНЫЙ ПОРТРЕТ БЕЗ ФИЛЬТРОВ + ВОЗДУШНАЯ СЕТКА) -->
+<section class="surf-white" id="about">
   <div class="wrap">
-    <div class="about-grid">
-      <div class="rv">
-        <div class="ab-pic"><img src="img/portrait-sceptre.webp" width="1200" height="1800" alt="Юлия Васильева" loading="lazy"></div>
+    <div class="ed-top-bar rv">
+      <span>Founder · Тюмень · Алтай</span>
+      <span class="accent">Амбассадор интуиции</span>
+    </div>
+
+    <div class="sec-head rv">
+      <h2 class="sec-title">Юлия <span class="red">Васильева</span></h2>
+      <p class="sec-aside">Предприниматель с 2006 года, инвестор, стратег-наставник, спикер, исследователь личности в бизнесе и проводник в места силы.</p>
+    </div>
+
+    <div class="founder-grid rv">
+      <div>
+        <div class="founder-photo">
+          <img src="img/reforma-portrait.webp" width="1066" height="1600" alt="Юлия Васильева – портрет" loading="lazy">
+        </div>
+        <div class="founder-stats">
+          <div class="f-stat"><strong>20+</strong><span>лет в познании человека</span></div>
+          <div class="f-stat"><strong>130+</strong><span>обучений в нейробиологии</span></div>
+          <div class="f-stat"><strong>5700 м</strong><span>три коры вокруг Кайласа</span></div>
+          <div class="f-stat"><strong>100+</strong><span>интервью «Сила личности»</span></div>
+        </div>
       </div>
 
-      <div class="rv">
-        <span class="ab-city">Автор · Тюмень · Алтай</span>
-        <h2 class="sec-title">Юлия Васильева</h2>
-        <p class="ab-lead">Предприниматель, инвестор, стратег-наставник, спикер, <strong>исследователь личности в бизнесе</strong>, проводник в места силы.</p>
-
-        <div class="ab-facts">
-          <div class="ab-f blue-f"><strong>20+ лет</strong><span>в познании устройства человека</span></div>
-          <div class="ab-f"><strong>130+</strong><span>обучений в психологии и нейробиологии</span></div>
-          <div class="ab-f"><strong>5700 м</strong><span>три коры вокруг Кайласа</span></div>
-          <div class="ab-f"><strong>100+</strong><span>интервью «Сила личности»</span></div>
-        </div>
-
-        <ul class="creds">
+      <div>
+        <p class="founder-lead">Более 20 лет исследую психику человека и то, как наше бессознательное влияет на масштаб, деньги, решения и качество жизни.</p>
+        <ul class="creds-hair">
           <li><strong>CEO VASILEVA PROJECT</strong> – масштабные деловые события и корпоративное обучение</li>
-          <li>Партнёр Стаса Кузавова – консалтинг и развитие сильных управленческих команд</li>
-          <li>Партнёр ALTAY LAND – подбор ликвидных участков на Алтае для жизни и инвестиций</li>
-          <li>Автор и ведущая программы «Сила личности» на «Комсомольской правде», 100+ интервью с известными персонажами</li>
-          <li>Победитель федеральной бизнес-премии «Люди дела» в номинации «Наставник года»</li>
-          <li>Участница встречи с Президентом России; упомянута в книге Максима Батырева «45 татуировок личности»</li>
+          <li><strong>Партнёр Стаса Кузавова</strong> – консалтинг и развитие сильных управленческих команд</li>
+          <li><strong>Партнёр ALTAY LAND</strong> – подбор ликвидных участков на Алтае для жизни и инвестиций</li>
+          <li><strong>Автор и ведущая программы «Сила личности»</strong> на «Комсомольской правде», 100+ интервью с известными персонажами</li>
+          <li><strong>Победитель федеральной бизнес-премии «Люди дела»</strong> в номинации «Наставник года»</li>
+          <li><strong>Участница встречи с Президентом России</strong>; упомянута в книге Максима Батырева «45 татуировок личности»</li>
         </ul>
       </div>
     </div>
 
-    <div class="powers">
-      <div class="pw-card rv">
-        <h4>Интуиция и корневые причины</h4>
-        <p>Помогаю обнаружить неочевидные причинно-следственные связи в сложных ситуациях, устранить саму причину и найти нестандартное решение бизнес-запроса.</p>
+    <div class="powers-hair rv">
+      <div class="pw-item">
+        <small>Интуиция и корневые причины</small>
+        <p>Помогу обнаружить неочевидные причинно-следственные связи в сложных ситуациях, увидеть реальный источник тупика и перестроить систему изнутри.</p>
       </div>
-      <div class="pw-card rv">
-        <h4>Анализ сложных систем</h4>
-        <p>Соединяю на первый взгляд несочетаемое – через такой взгляд находятся точные стратегические ходы, а сильные команды становятся ещё сильнее.</p>
-      </div>
-      <div class="pw-card rv">
-        <h4>Алтай для жизни и бизнеса</h4>
-        <p>Знаю много неочевидного про территорию Алтая – помогаю выбрать самые ликвидные локации и инвестиционные проекты.</p>
-      </div>
-      <div class="pw-card rv">
-        <h4>Опыт и баланс жизни</h4>
-        <p>Мама двух сыновей (10 и 8 лет), 15+ лет осознанной жизни, изучаю психологию, нейробиологию, метафизику и интерпретацию сновидений как язык интуиции.</p>
+      <div class="pw-item">
+        <small>Анализ сложных систем</small>
+        <p>Соединяю бизнес, психологию, телесные сигналы и стратегическое видение, делая сильные команды и лидеров ещё точнее и сильнее.</p>
       </div>
     </div>
 
-    <div class="media-band rv">
+    <!-- ДИПТИХ МЕДИА (КАК НИЖНИЕ ФОТО В MARGIELA REF 3, БЕЗ РАМОК И ФИЛЬТРОВ) -->
+    <div class="diptych rv">
+      <div class="diptych-pics">
+        <img src="img/radio-kp.webp" width="1200" height="900" alt="Юлия Васильева в студии КП" loading="lazy">
+        <img src="img/with-batyrev.webp" width="1200" height="800" alt="Юлия Васильева с Максимом Батыревым" loading="lazy">
+      </div>
       <div>
-        <h3>«Сила личности» на «Комсомольской правде»</h3>
-        <p>Более 100 глубоких разговоров с известными предпринимателями, мыслителями и управленцами – о том, как устроены сильные люди и из чего рождается масштаб их решений.</p>
-        <div class="guests">
-          <span class="guest">Максим Батырев</span>
-          <span class="guest">Алексей Ситников</span>
-          <span class="guest">Лариса Невидайло</span>
-          <span class="guest">Илья Пискулин</span>
-          <span class="guest">Наталья Шевчик</span>
-          <span class="guest">Ольга Екизеева</span>
+        <h3>Сила личности на «Комсомольской правде»</h3>
+        <p>Авторская передача о том, что стоит за результатами больших предпринимателей и визионеров – более ста живых эфиров и честных бесед.</p>
+        <div class="guest-line">
+          <span>Максим Батырев</span>
+          <span>Игорь Манн</span>
+          <span>Михаил Гребенюк</span>
+          <span>Ольга Езикеева</span>
+          <span>Олег Гадецкий</span>
+          <span>Сергей Колесников</span>
         </div>
-      </div>
-      <div class="media-pics">
-        <img src="img/radio-kp.webp" width="1000" height="903" alt="Студия Комсомольской правды – Сила личности" loading="lazy">
-        <img src="img/with-batyrev.webp" width="1000" height="905" alt="Юлия Васильева и Максим Батырев" loading="lazy">
       </div>
     </div>
 
-    <div class="formats-row">
-      <div class="fm-card rv">
+    <div class="cols-3 rv">
+      <article class="col-3">
         <div>
-          <h4>Мастер-группа RE'ФОРМА</h4>
-          <p style="margin-top:8px">8 недель работы в закрытой группе: жить в масштабе своей природы. Старт 2 февраля.</p>
+          <small>Корпоративные проекты</small>
+          <p>Стратегические сессии и бизнес-события на 1000+ участников для владельцев и управленцев.</p>
         </div>
-        <a href="reforma.html" style="font-size:13px;font-weight:700;color:var(--red)">Открыть страницу RE'ФОРМА →</a>
-      </div>
-      <div class="fm-card rv">
+        <img src="img/hall-crowd.webp" width="1400" height="933" alt="Масштабные деловые события" loading="lazy">
+      </article>
+      <article class="col-3">
         <div>
-          <h4>Личное наставничество</h4>
-          <p style="margin-top:8px">Индивидуальная работа с предпринимателями и первыми лицами в точках трансформации и выбора нового уровня.</p>
+          <small>Личное наставничество</small>
+          <p>Глубокие индивидуальные разборы запросов собственников, поиск точных решений и нового масштаба.</p>
         </div>
-        <a href="https://telegram.me/vasileva_ju" target="_blank" rel="noopener" style="font-size:13px;font-weight:700;color:var(--red)">Обсудить в Telegram →</a>
-      </div>
-      <div class="fm-card rv">
-        <div class="fm-img"><img src="img/altai.webp" width="1200" height="800" alt="Экспедиции на Алтай и в места силы" loading="lazy"></div>
+        <img src="img/reforma-arch.webp" width="1066" height="1600" style="object-position:center 28%" alt="Юлия Васильева – наставничество" loading="lazy">
+      </article>
+      <article class="col-3">
         <div>
-          <h4>Места силы и экспедиции</h4>
-          <p style="margin-top:6px">Авторские путешествия на Алтай, к Кайласу и сильные бизнес-события в партнёрстве с Altay Land.</p>
+          <small>Алтай и места силы</small>
+          <p>Инвестиции, территории Алтая для жизни и выездные глубокие программы перезагрузки.</p>
         </div>
-      </div>
+        <img src="img/blue-horizon.webp" width="1024" height="576" alt="Алтай и горизонты" loading="lazy">
+      </article>
     </div>
   </div>
 </section>
 
-<!-- 9. КОНТАКТЫ (СТРОКИ СО СТРЕЛКАМИ ↗ ИЗ REF 1 FLOW AGENCY) -->
-<section class="surf-paper" id="contacts">
+<!-- 9. КОНТАКТЫ (ТОЧНАЯ ВЁРСТКА REF 1 FLOW AGENCY «CONTACTS»: ЧИСТЫЕ СТРОКИ НА ВСЮ ШИРИНУ + СТРЕЛКИ ↗) -->
+<section class="blend-w-to-p" id="contacts">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div>
-        <div class="sec-kicker">✺ Контакты</div>
-        <h2 class="sec-title">До встречи <span class="red">25 декабря</span></h2>
-      </div>
+    <div class="ed-top-bar rv">
+      <span>Контакты и регистрация</span>
+      <span>Юлия Васильева</span>
     </div>
 
-    <div class="c-editorial">
-      <div class="c-rows rv">
-        <a class="c-line" href="tel:+79224713351">
-          <span class="c-lbl">Телефон</span>
-          <span class="c-val">+7 922 471 33 51 <span>↗</span></span>
-        </a>
-        <a class="c-line" href="mailto:vasileva@toptmn.ru">
-          <span class="c-lbl">E-mail</span>
-          <span class="c-val">vasileva@toptmn.ru <span>↗</span></span>
-        </a>
-        <a class="c-line" href="https://telegram.me/vasileva_ju" target="_blank" rel="noopener">
-          <span class="c-lbl">Telegram</span>
-          <span class="c-val">@vasileva_ju <span>↗</span></span>
-        </a>
-        <a class="c-line" href="https://max.ru/u/f9LHodD0cOIo8VGV1ufnh3Lr8_F0NnQhURHJJojdNkw_Ukuy5zbgOLIde1A" target="_blank" rel="noopener">
-          <span class="c-lbl">Мессенджер MAX</span>
-          <span class="c-val">Написать лично <span>↗</span></span>
-        </a>
-      </div>
+    <h2 class="contacts-head rv">До встречи 25 декабря</h2>
 
-      <div class="c-box blue-box rv">
-        <h3>Участие в интенсиве</h3>
-        <p style="color:rgba(255,255,255,.9);font-size:15.5px;margin-bottom:22px">Оформите билет на предновогодний интенсив «ДЕЛО № 2027» на 25 декабря онлайн или задайте вопрос лично Юлии в мессенджере.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:10px">
-          <a href="https://cbiletom.ru/widget/1/frame.php?id=15066" data-ticket="ДЕЛО № 2027 · Выбор тарифа" class="btn btn-white">Билеты · ДЕЛО № 2027</a>
-          <a href="reforma.html" class="btn btn-red">Мастер-группа RE'ФОРМА</a>
-        </div>
-      </div>
+    <div class="c-rows rv">
+      <a class="c-line" href="tel:+79224713351">
+        <span class="c-lbl">Телефон</span>
+        <span class="c-val">+7 922 471 33 51</span>
+        <span class="c-arr">↗</span>
+      </a>
+      <a class="c-line" href="mailto:vasileva@toptmn.ru">
+        <span class="c-lbl">E-mail</span>
+        <span class="c-val">vasileva@toptmn.ru</span>
+        <span class="c-arr">↗</span>
+      </a>
+      <a class="c-line" href="https://telegram.me/vasileva_ju" target="_blank" rel="noopener">
+        <span class="c-lbl">Telegram</span>
+        <span class="c-val">@vasileva_ju</span>
+        <span class="c-arr">↗</span>
+      </a>
+      <a class="c-line" href="https://max.ru/u/f9LHodD0cOIo8VGV1ufnh3Lr8_F0NnQhURHJJojdNkw_Ukuy5zbgOLIde1A" target="_blank" rel="noopener">
+        <span class="c-lbl">Мессенджер MAX</span>
+        <span class="c-val">Написать лично</span>
+        <span class="c-arr">↗</span>
+      </a>
+      <a class="c-line" href="https://cbiletom.ru/widget/1/frame.php?id=15066" data-ticket="ДЕЛО № 2027 · Выбор тарифа">
+        <span class="c-lbl">Интенсив 25 декабря</span>
+        <span class="c-val" style="color:var(--red)">Оформить билет · ДЕЛО № 2027</span>
+        <span class="c-arr" style="color:var(--red)">↗</span>
+      </a>
+      <a class="c-line" href="reforma.html">
+        <span class="c-lbl">2 февраля – 30 марта</span>
+        <span class="c-val" style="color:var(--blue)">Мастер-группа RE'ФОРМА</span>
+        <span class="c-arr" style="color:var(--blue)">↗</span>
+      </a>
     </div>
   </div>
 </section>
 
-<footer>
-  <div class="wrap">
-    <span>© Юлия Васильева · vvasila.ru</span>
+<footer class="foot">
+  <div class="wrap foot-row">
+    <div>© Юлия Васильева · vvasila.ru</div>
     <button type="button" class="policy-btn" id="open-policy">Политика обработки персональных данных</button>
-    <span>16+</span>
+    <div>16+</div>
   </div>
 </footer>
 
 <div class="dock" id="dock">
   <a href="#topics" class="btn btn-outline">Программа</a>
-  <a href="#prices" class="btn btn-red">Билеты</a>
+  <a href="https://cbiletom.ru/widget/1/frame.php?id=15066" data-ticket="Билет · ДЕЛО № 2027" class="btn btn-burgundy">Билеты</a>
 </div>
 
-<!-- TICKET MODAL -->
 <div class="tmodal" id="tmodal" role="dialog" aria-modal="true" aria-labelledby="tmodal-title" hidden>
   <div class="tmodal-box">
     <div class="tmodal-head">
@@ -726,26 +714,23 @@
   </div>
 </div>
 
-<!-- PRIVACY POLICY MODAL -->
 <div class="tmodal" id="pmodal" role="dialog" aria-modal="true" aria-labelledby="pmodal-title" hidden>
-  <div class="tmodal-box pmodal-box">
+  <div class="tmodal-box">
     <div class="tmodal-head">
       <div class="tmodal-title" id="pmodal-title">Политика обработки персональных данных</div>
       <div class="tmodal-actions">
         <button class="tmodal-close" id="pmodal-close" type="button" aria-label="Закрыть">×</button>
       </div>
     </div>
-    <div class="pmodal-body">
-      <p><strong>Сайт</strong> – ресурс, размещённый в сети Интернет по адресу <a href="https://vvasila.ru" target="_blank" rel="noopener">https://vvasila.ru</a>.</p>
-      <p><strong>Пользователь</strong> – физическое лицо, посещающее Сайт и взаимодействующее с его сервисами.</p>
-      <h4>1. Общие положения</h4>
-      <p>1.1. Администрация сайта уважает право каждого Пользователя на конфиденциальность персональных данных и обрабатывает их исключительно в целях связи, регистрации на мероприятия и исполнения договорных обязательств.</p>
-      <p>1.2. Настоящая Политика применяется только к сайту https://vvasila.ru. Платёжные и билетные сервисы третьих лиц (в том числе cbiletom.ru и мессенджеры) действуют в соответствии с их собственными политиками конфиденциальности.</p>
-      <h4>2. Цели и условия обработки</h4>
-      <p>2.1. Персональные данные используются для обратной связи с Пользователем, направления организационных деталей интенсива, а также для предоставления доступа к оплаченным материалам.</p>
-      <p>2.2. Обработка осуществляется с соблюдением Федерального закона РФ № 152-ФЗ «О персональных данных».</p>
-      <h4>3. Обратная связь и отзыв согласия</h4>
-      <p>3.1. По всем вопросам, связанным с обработкой персональных данных, или для отзыва согласия вы можете написать на электронную почту <a href="mailto:vasileva@toptmn.ru">vasileva@toptmn.ru</a> или позвонить по телефону <a href="tel:+79224713351">+7 922 471 33 51</a>.</p>
+    <div class="pmodal-scroll">
+      <h3>1. Общие положения</h3>
+      <p>Настоящая Политика определяет порядок обработки персональных данных и меры по обеспечению их безопасности, предпринимаемые ИП Васильевой Юлией (далее – Оператор) на сайте <strong>vvasila.ru</strong>.</p>
+      <h3>2. Цели обработки персональных данных</h3>
+      <p>Оператор обрабатывает персональные данные пользователей (ФИО, телефон, адрес электронной почты) для регистрации на мероприятия, оформления билетов и консультаций по программам.</p>
+      <h3>3. Правовые основания и хранение</h3>
+      <p>Обработка осуществляется в соответствии с Федеральным законом № 152-ФЗ «О персональных данных» с согласия субъекта персональных данных и при соблюдении мер защиты информации от неправомерного доступа.</p>
+      <h3>4. Контакты Оператора</h3>
+      <p>По всем вопросам, связанным с обработкой и отзывом персональных данных: <a href="mailto:vasileva@toptmn.ru" style="color:#840016;text-decoration:underline">vasileva@toptmn.ru</a>, тел. +7 922 471 33 51.</p>
     </div>
   </div>
 </div>
