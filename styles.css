@@ -6,19 +6,19 @@
   --navy-mid:#142E58;
   --cobalt:#1F4580;
   --ice:#A6C4EB;
-  --ice-soft:rgba(166,196,235,.78);
+  --ice-soft:#C2D7F2;
   --gallery:#F3F5F8;
   --silver:#E3E8F0;
   --white:#FFFFFF;
   --burgundy:#62111E;
   --burgundy-hi:#7D1627;
-  --ink:#0E1420;
-  --ink2:#232C3D;
-  --muted:#5B6678;
-  --line:rgba(14,20,32,.11);
-  --line-dark:rgba(166,196,235,.18);
+  --ink:#07142B;
+  --ink2:#162235;
+  --muted:#3A4860;
+  --line:rgba(7,20,43,.13);
+  --line-dark:rgba(166,196,235,.24);
   --max:1180px;
-  --font-display:'Forum',Georgia,serif;
+  --font-display:'Forum','Montserrat',Georgia,serif;
   --font-body:'Montserrat',-apple-system,BlinkMacSystemFont,sans-serif;
   --font-script:'Great Vibes',cursive;
 }
@@ -56,9 +56,9 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
 /* SLEEK FROSTED GLASS TOP NAV (ZENRIXA STYLE) */
 .nav{
   position:fixed;top:0;left:0;right:0;z-index:80;
-  background:rgba(225,231,240,.72);
+  background:rgba(255,255,255,.92);
   backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
-  border-bottom:1px solid rgba(11,28,56,.07);
+  border-bottom:1px solid rgba(7,20,43,.1);
 }
 .nav-row{height:64px;display:flex;align-items:center;justify-content:space-between;gap:14px}
 .brand{display:flex;align-items:center;gap:10px;min-width:0;flex:none}
@@ -180,7 +180,7 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
   display:grid;place-items:center;font-size:13px;font-style:normal;flex:none;
 }
 .btn-navy:hover{background:var(--cobalt);border-color:var(--cobalt)}
-.btn-outline{background:rgba(255,255,255,.65);color:var(--navy);border:1.5px solid rgba(11,28,56,.28)}
+.btn-outline{background:rgba(255,255,255,.92);color:var(--navy-deep);border:1.5px solid var(--navy);font-weight:600}
 .btn-outline:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
 .btn-white-pill{background:#fff;color:var(--navy);border:1px solid #fff;padding-right:8px}
 .btn-white-pill .arr{
@@ -199,59 +199,58 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
 .btn-frost:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
 
 /* ======================================================================
-   1. HERO — 1-TO-1 ZENRIXA COMPOSITION IN DEEP COBALT NAVY & COOL SILVER MIST
+   1. HERO — 1-TO-1 ZENRIXA COMPOSITION (SIDE PROFILE + BOLD CRYSTAL-CLEAR ДЕЛО № 2027)
    ====================================================================== */
 .zx-hero{
   padding:0;
   background:
-    radial-gradient(ellipse 68% 60% at 50% 42%, #F3F6FA 0%, #E1E7F0 52%, #CFD8E6 100%);
+    radial-gradient(ellipse 68% 64% at 54% 44%, #F2F5FA 0%, #D9E2EE 56%, #C3CFE0 100%);
   position:relative;
   overflow:clip;
 }
 .zx-stage{
   position:relative;
   min-height:100svh;
-  max-height:940px;
+  max-height:920px;
   display:flex;
   align-items:center;
   padding:74px 0 84px;
   overflow:hidden;
 }
 
-/* GIANT FULL-WIDTH WHITE WORDMARK BEHIND SPEAKER SHOULDERS (EXACT ZENRIXA LAYER) */
+/* GIANT UNOBSTRUCTED SPLIT WORDMARK BEHIND SPEAKER PROFILE (ДЕЛО LEFT · 2027 RIGHT) */
 .zx-bg-word{
   position:absolute;
   left:0;right:0;
-  bottom:24px;
-  text-align:center;
-  font-family:var(--font-display);
-  font-weight:400;
-  font-size:clamp(88px,16vw,244px);
+  bottom:62px;
+  padding:0 clamp(18px,3.2vw,44px);
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  font-family:var(--font-body);
+  font-weight:700;
+  font-size:clamp(68px,10.4vw,150px);
   line-height:.84;
-  letter-spacing:.035em;
-  background:linear-gradient(180deg,rgba(255,255,255,.95) 0%,rgba(255,255,255,.32) 92%);
-  -webkit-background-clip:text;
-  background-clip:text;
-  color:transparent;
+  letter-spacing:-.025em;
+  color:rgba(255,255,255,.82);
   pointer-events:none;
   user-select:none;
   z-index:1;
   white-space:nowrap;
 }
 
-/* CENTERED FULL-HEIGHT PORTRAIT RISING OUT OF BOTTOM GLASS BAR OVER WORDMARK */
+/* CENTERED SIDE-PROFILE PORTRAIT FACING LEFT TOWARD THE TITLE */
 .zx-portrait{
   position:absolute;
-  left:50%;
-  bottom:26px;
+  left:53%;
+  bottom:22px;
   transform:translateX(-50%);
-  height:min(82svh,725px);
+  height:min(82svh,730px);
   display:flex;
   align-items:flex-end;
   justify-content:center;
   z-index:3;
   pointer-events:none;
-  overflow:hidden;
 }
 .zx-portrait img{
   height:100%;
@@ -259,7 +258,7 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
   max-width:none;
   object-fit:contain;
   object-position:bottom center;
-  filter:contrast(1.06) drop-shadow(0 18px 42px rgba(7,20,43,.14));
+  filter:contrast(1.08);
 }
 
 /* 3-ZONE GRID AROUND CENTERED PORTRAIT */
@@ -267,53 +266,76 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
   position:relative;
   z-index:4;
   display:grid;
-  grid-template-columns:1.05fr .82fr .92fr;
-  gap:24px;
+  grid-template-columns:1.1fr .74fr .94fr;
+  gap:22px;
   align-items:center;
   width:100%;
   max-width:1360px;
 }
 
-/* LEFT ZONE */
+/* LEFT ZONE — CRYSTAL-CLEAR FOREGROUND TITLE & QUESTION */
 .zx-left{
   display:flex;
   flex-direction:column;
   align-items:flex-start;
-  gap:18px;
+  gap:14px;
   position:relative;
   z-index:4;
-  margin-top:-36px;
+  margin-top:-28px;
 }
 .zx-eyebrow{
   font-size:13px;
-  font-weight:500;
-  color:var(--navy);
+  font-weight:600;
+  color:var(--cobalt);
   padding-left:10px;
-  border-left:2px solid var(--cobalt);
-  line-height:1.15;
+  border-left:2.5px solid var(--cobalt);
+  line-height:1.2;
+}
+.zx-brand-title{
+  font-family:var(--font-body);
+  font-weight:700;
+  font-size:clamp(36px,3.65vw,54px);
+  line-height:.98;
+  letter-spacing:-.025em;
+  color:var(--navy-deep);
+  white-space:nowrap;
+}
+.zx-brand-title span{color:var(--cobalt)}
+.zx-brand-sub{
+  font-family:var(--font-body);
+  font-size:clamp(16px,1.4vw,19.5px);
+  font-weight:600;
+  color:var(--burgundy);
+  margin-top:-4px;
+  line-height:1.2;
+}
+.zx-brand-sub em{
+  font-family:var(--font-script);
+  font-style:normal;
+  font-weight:400;
+  font-size:1.5em;
+  color:var(--burgundy);
 }
 .zx-title{
-  font-family:var(--font-display);
-  font-weight:400;
-  font-size:clamp(30px,3.1vw,46px);
-  line-height:1.08;
-  letter-spacing:-.015em;
-  color:var(--navy);
-  max-width:16ch;
+  font-family:var(--font-body);
+  font-weight:500;
+  font-size:clamp(16.5px,1.35vw,20px);
+  line-height:1.38;
+  color:var(--ink);
+  max-width:30ch;
 }
-.zx-title .q-line{display:inline}
-.zx-title .hl{color:var(--cobalt)}
+.zx-title .hl{color:var(--cobalt);font-weight:700}
 .zx-trust{
   display:flex;
   align-items:center;
   gap:10px;
-  font-size:13px;
-  font-weight:500;
+  font-size:13.5px;
+  font-weight:600;
   color:var(--ink2);
 }
 .zx-stars{color:var(--burgundy);letter-spacing:2px;font-size:13px}
 .zx-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
-.zx-btns .btn{min-height:46px;font-size:13.5px}
+.zx-btns .btn{min-height:46px;font-size:14px;font-weight:600}
 
 /* RIGHT ZONE */
 .zx-right{
@@ -321,36 +343,36 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
   flex-direction:column;
   align-items:flex-end;
   justify-content:space-between;
-  gap:54px;
+  gap:24px;
   position:relative;
   z-index:4;
-  margin-top:-24px;
+  margin-top:-20px;
 }
 
-/* ZENRIXA FROSTED GLASS 2-PART FLOATING WIDGET CARD */
+/* ZENRIXA FROSTED GLASS 2-PART FLOATING WIDGET CARD — HIGH CONTRAST */
 .zx-glass-card{
-  width:min(100%,334px);
-  border-radius:24px;
-  background:rgba(255,255,255,.46);
+  width:min(100%,336px);
+  border-radius:22px;
+  background:rgba(255,255,255,.90);
   backdrop-filter:blur(22px);
   -webkit-backdrop-filter:blur(22px);
-  border:1px solid rgba(255,255,255,.78);
+  border:1px solid #FFFFFF;
   padding:11px;
   display:grid;
-  grid-template-columns:124px 1fr;
+  grid-template-columns:112px 1fr;
   gap:14px;
   align-items:stretch;
-  box-shadow:0 18px 40px rgba(7,20,43,.08);
+  box-shadow:0 20px 44px rgba(7,20,43,.12);
   transition:transform .22s ease,box-shadow .22s ease;
 }
 .zx-glass-card:hover{
   transform:translateY(-3px);
-  box-shadow:0 22px 48px rgba(7,20,43,.13);
+  box-shadow:0 24px 52px rgba(7,20,43,.16);
 }
 .zx-card-tile{
   background:linear-gradient(155deg,var(--navy-deep) 0%,var(--navy-mid) 100%);
-  border-radius:16px;
-  min-height:118px;
+  border-radius:15px;
+  min-height:110px;
   display:flex;
   flex-direction:column;
   align-items:center;
@@ -359,14 +381,14 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
   color:#fff;
 }
 .zx-card-tile span{
-  font-family:var(--font-display);
-  font-size:32px;
+  font-family:var(--font-body);
+  font-weight:700;
+  font-size:36px;
   line-height:1;
-  letter-spacing:.04em;
 }
 .zx-card-tile small{
   font-size:11px;
-  font-weight:500;
+  font-weight:600;
   color:var(--ice);
   letter-spacing:.08em;
 }
@@ -374,26 +396,21 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
   display:flex;
   flex-direction:column;
   justify-content:space-between;
-  padding:6px 4px 4px 0;
+  padding:4px 4px 2px 0;
 }
 .zx-card-body strong{
-  font-family:var(--font-display);
-  font-weight:400;
-  font-size:24px;
-  line-height:1.05;
-  color:var(--navy);
+  font-family:var(--font-body);
+  font-weight:700;
+  font-size:19px;
+  line-height:1.1;
+  color:var(--navy-deep);
 }
 .zx-card-body span{
-  font-size:13px;
-  line-height:1.35;
+  font-size:13.5px;
+  font-weight:500;
+  line-height:1.38;
   color:var(--ink2);
   margin-top:4px;
-}
-.zx-card-body em{
-  font-family:var(--font-script);
-  font-style:normal;
-  font-size:1.55em;
-  color:var(--burgundy);
 }
 .zx-card-dots{
   display:flex;
@@ -403,50 +420,59 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
 }
 .zx-card-dots i{
   width:26px;height:26px;border-radius:50%;
-  background:rgba(11,28,56,.1);
-  color:var(--navy);
+  background:var(--navy-deep);
+  color:#fff;
   display:grid;place-items:center;
   font-style:normal;font-size:11px;
 }
 
 .zx-right-note{
-  max-width:320px;
-  text-align:right;
+  width:min(100%,336px);
+  text-align:left;
+  background:rgba(255,255,255,.84);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+  border:1px solid rgba(255,255,255,.95);
+  border-radius:18px;
+  padding:16px 18px;
+  box-shadow:0 14px 32px rgba(7,20,43,.08);
 }
 .zx-right-lbl{
-  font-size:12px;
-  font-weight:600;
-  color:var(--navy);
-  margin-bottom:8px;
+  font-size:12.5px;
+  font-weight:700;
+  color:var(--cobalt);
+  margin-bottom:6px;
+  letter-spacing:.02em;
 }
 .zx-right-note p{
-  font-size:13.8px;
-  line-height:1.54;
-  color:var(--ink2);
+  font-size:14.2px;
+  font-weight:500;
+  line-height:1.52;
+  color:var(--ink);
 }
 
-/* FULL-WIDTH FLOATING DEEP-NAVY GLASS BAR OVER SHOULDERS AT BOTTOM (EXACT ZENRIXA BAR!) */
+/* FULL-WIDTH FLOATING DEEP-NAVY GLASS BAR OVER SHOULDERS AT BOTTOM */
 .zx-bottom-bar{
   position:absolute;
   left:clamp(18px,3.2vw,44px);
   right:clamp(18px,3.2vw,44px);
   bottom:18px;
   z-index:5;
-  height:48px;
+  height:50px;
   border-radius:999px;
-  background:linear-gradient(90deg,rgba(14,35,70,.42) 0%,rgba(7,20,43,.92) 20%,rgba(7,20,43,.94) 80%,rgba(14,35,70,.42) 100%);
+  background:rgba(7,20,43,.95);
   backdrop-filter:blur(18px);
   -webkit-backdrop-filter:blur(18px);
-  border:1px solid rgba(166,196,235,.28);
+  border:1px solid rgba(166,196,235,.32);
   padding:0 clamp(18px,2.4vw,30px);
   display:flex;
   align-items:center;
   justify-content:space-between;
   gap:12px;
   color:#fff;
-  font-size:13px;
-  font-weight:500;
-  box-shadow:0 14px 34px rgba(7,20,43,.22);
+  font-size:13.5px;
+  font-weight:600;
+  box-shadow:0 14px 34px rgba(7,20,43,.24);
 }
 .zx-bar-mid{color:var(--ice)}
 .zx-bar-scroll{color:#fff;transition:color .18s}
@@ -456,71 +482,58 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
 
 /* RESPONSIVE TABLET ADJUSTMENT */
 @media(max-width:1180px){
-  .zx-grid{grid-template-columns:1fr .65fr .9fr}
-  .zx-title{font-size:clamp(26px,2.8vw,36px)}
-  .zx-glass-card{width:280px;grid-template-columns:98px 1fr}
+  .zx-grid{grid-template-columns:1.1fr .55fr .92fr}
+  .zx-brand-title{font-size:clamp(34px,3.8vw,48px)}
+  .zx-glass-card,.zx-right-note{width:290px}
+  .zx-glass-card{grid-template-columns:92px 1fr}
 }
 
-/* MOBILE HERO — EXACT ZENRIXA STAGE FULL-BLEED ON TOP + 2-LINE QUESTION & PILL BUTTONS BELOW */
+/* MOBILE HERO — CRYSTAL-CLEAR ДЕЛО № 2027 LEFT + SIDE PROFILE RIGHT + 2-LINE QUESTION BELOW */
 @media(max-width:860px){
   .zx-hero{
-    background:linear-gradient(180deg,#DDE4EE 0%,#E8EEF5 50%,#FFFFFF 52%,#FFFFFF 100%);
+    background:linear-gradient(180deg,#D6DFEC 0%,#E5ECF5 48%,#FFFFFF 50%,#FFFFFF 100%);
   }
   .zx-stage{
     min-height:0;
     max-height:none;
-    height:clamp(405px,52svh,460px);
+    height:clamp(335px,44svh,395px);
     padding:54px 0 0;
-    background:radial-gradient(ellipse 80% 70% at 50% 42%,#F4F7FB 0%,#DFE6F0 58%,#CCD6E6 100%);
-    align-items:flex-start;
+    background:radial-gradient(ellipse 85% 75% at 72% 45%,#EFF3F9 0%,#D5DFEC 58%,#BECADB 100%);
+    align-items:center;
   }
-  .zx-bg-word{
-    bottom:38px;
-    font-size:19.5vw;
-    letter-spacing:.02em;
-  }
+  .zx-bg-word{display:none}
   .zx-portrait{
-    height:calc(100% - 122px);
-    bottom:20px;
+    left:auto;
+    right:-18px;
+    transform:none;
+    height:calc(100% - 58px);
+    bottom:18px;
   }
   .zx-grid{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding-top:10px;
-    gap:8px;
+    display:block;
+    padding-top:0;
+    padding-bottom:44px;
   }
-  .zx-left{margin:0;gap:0}
-  .zx-eyebrow{font-size:11.5px;padding-left:8px;max-width:16ch}
-  .zx-title,.zx-trust,.zx-btns,.zx-center-gap,.zx-right-note{display:none}
-
-  /* Compact Zenrixa floating glass pill top-right on mobile */
-  .zx-right{margin:0;gap:0}
-  .zx-glass-card{
-    width:auto;
-    grid-template-columns:auto auto;
-    gap:8px;
-    padding:5px 10px 5px 5px;
-    border-radius:14px;
-    align-items:center;
+  .zx-left{
+    margin:0;
+    gap:7px;
+    max-width:53%;
   }
-  .zx-card-tile{
-    min-height:0;
-    width:34px;height:34px;
-    border-radius:9px;
-    gap:0;
+  .zx-eyebrow{font-size:11px;padding-left:8px;color:var(--cobalt);border-left-width:2px;line-height:1.25}
+  .zx-brand-title{
+    font-size:clamp(28px,7.8vw,35px);
+    line-height:.98;
+    white-space:normal;
   }
-  .zx-card-tile span{font-size:14px}
-  .zx-card-tile small{display:none}
-  .zx-card-body{padding:0}
-  .zx-card-body strong{font-size:14.5px;line-height:1.05}
-  .zx-card-body span{font-size:10px;margin-top:1px;white-space:nowrap}
-  .zx-card-dots{display:none}
+  .zx-brand-title span{display:block;font-size:1.18em}
+  .zx-brand-sub{font-size:12.8px;line-height:1.28;margin-top:2px}
+  .zx-title,.zx-trust,.zx-btns,.zx-center-gap,.zx-right{display:none}
 
   .zx-bottom-bar{
     left:14px;right:14px;bottom:12px;
-    height:40px;padding:0 16px;
-    font-size:11.5px;
+    height:38px;padding:0 14px;
+    font-size:11.2px;
+    white-space:nowrap;
   }
   .zx-bar-scroll{display:none}
 
@@ -529,23 +542,24 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
     display:flex;
     flex-direction:column;
     gap:12px;
-    padding-top:18px;
-    padding-bottom:24px;
+    padding-top:16px;
+    padding-bottom:22px;
     background:var(--white);
   }
   .zx-mob-q{
-    font-family:var(--font-display);
-    font-weight:400;
-    font-size:clamp(17.5px,4.85vw,21px);
-    line-height:1.22;
-    letter-spacing:-.012em;
-    color:var(--navy);
+    font-family:var(--font-body);
+    font-weight:700;
+    font-size:clamp(14.6px,3.95vw,17px);
+    line-height:1.3;
+    letter-spacing:-.015em;
+    color:var(--navy-deep);
   }
   .zx-mob-q .q-line{display:block;white-space:nowrap}
   .zx-mob-q .hl{color:var(--cobalt)}
   .zx-mob-desc{
     font-size:14.8px;
-    line-height:1.5;
+    font-weight:500;
+    line-height:1.52;
     color:var(--ink2);
   }
   .zx-mob-btns{
@@ -554,7 +568,7 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
     gap:10px;
     margin-top:2px;
   }
-  .zx-mob-btns .btn{min-height:46px;padding:8px 10px;font-size:14px}
+  .zx-mob-btns .btn{min-height:46px;padding:8px 10px;font-size:14px;font-weight:600}
   .zx-mob-btns .btn-navy{padding:8px 8px 8px 16px;justify-content:space-between}
 }
 
@@ -607,7 +621,7 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
 }
 .az-topbar-row{
   display:flex;align-items:center;justify-content:space-between;gap:12px;
-  font-size:11.5px;font-weight:500;letter-spacing:.12em;color:rgba(166,196,235,.68);
+  font-size:12px;font-weight:600;letter-spacing:.12em;color:rgba(212,228,250,.9);
 }
 .az-scroll-pill{
   display:inline-flex;align-items:center;gap:8px;
@@ -632,15 +646,15 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
   letter-spacing:-.01em;
 }
 .az-big-quote .bright{color:#FFFFFF}
-.az-big-quote .dim{color:rgba(166,196,235,.58)}
+.az-big-quote .dim{color:#96B8E8}
 .az-sub{
   max-width:56ch;
   margin:clamp(22px,3vw,34px) auto 0;
   font-size:clamp(15.5px,1.3vw,17.5px);
   line-height:1.62;
-  color:rgba(216,229,248,.78);
+  color:rgba(242,247,255,.94);
 }
-.az-sub strong{color:#fff;font-weight:600}
+.az-sub strong{color:#fff;font-weight:700}
 .az-script{
   margin-top:22px;
   display:flex;flex-direction:column;align-items:center;gap:4px;
@@ -648,9 +662,9 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
 .az-script q{
   font-family:var(--font-script);
   font-size:clamp(28px,3.2vw,40px);
-  color:var(--ice);line-height:1.18;quotes:none;
+  color:#C4DDFB;line-height:1.18;quotes:none;
 }
-.az-script span{font-size:13px;font-weight:500;color:rgba(255,255,255,.62)}
+.az-script span{font-size:13.5px;font-weight:600;color:rgba(226,238,255,.88)}
 
 /* AZENTOS BOTTOM BENTO SHOWCASE DOCK */
 .az-bento{
@@ -672,7 +686,7 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
   font-family:var(--font-display);font-weight:400;
   font-size:clamp(24px,2.4vw,32px);line-height:1.1;color:#fff;
 }
-.az-bento-lead p{font-size:14px;line-height:1.5;color:rgba(195,214,242,.74)}
+.az-bento-lead p{font-size:14.5px;line-height:1.52;color:rgba(232,241,255,.92)}
 .az-bento-light,.az-bento-photo{
   border-radius:16px;overflow:hidden;min-height:200px;
 }
@@ -680,12 +694,12 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
 .az-bento-dark{
   border-radius:16px;
   background:linear-gradient(155deg,#0D2246 0%,#081733 100%);
-  border:1px solid rgba(166,196,235,.18);
+  border:1px solid rgba(166,196,235,.22);
   padding:20px 18px;
   display:flex;flex-direction:column;justify-content:space-between;gap:12px;
 }
 .az-bento-num{font-family:var(--font-display);font-size:clamp(40px,4vw,54px);line-height:.95;color:#fff}
-.az-bento-lbl{font-size:13.8px;line-height:1.45;color:var(--ice)}
+.az-bento-lbl{font-size:14.2px;font-weight:500;line-height:1.45;color:#DCEAFF}
 
 @media(max-width:960px){
   .az-bento{grid-template-columns:1fr 1fr}
@@ -823,6 +837,14 @@ section{position:relative;padding:clamp(48px,6vw,88px) 0;scroll-margin-top:58px}
   height:92%;width:auto;max-width:92%;
   object-fit:contain;object-position:bottom center;
   filter:contrast(1.06);
+}
+.ur-photo-panel{background:#4E5561}
+.ur-photo-panel .ur-coord{color:rgba(255,255,255,.92);text-shadow:0 1px 10px rgba(0,0,0,.4)}
+.ur-photo-panel img{
+  left:0;top:0;bottom:0;transform:none;
+  width:100%;height:100%;max-width:none;
+  object-fit:cover;object-position:center 20%;
+  filter:contrast(1.06) brightness(.95);
 }
 
 /* OPEN BORDERLESS 7-POINT EDITORIAL INDEX BELOW URBANROCHA FRAME */
