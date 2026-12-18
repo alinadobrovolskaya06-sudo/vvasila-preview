@@ -23,7 +23,7 @@
     menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open')})});
   }
 
-  /* SAFE SCROLL REVEAL (NEVER TRAPS CONTENT INVISIBLE) */
+  /* SAFE SCROLL REVEAL */
   var els=document.querySelectorAll('.rv');
   if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
     document.documentElement.classList.add('js-rv');
@@ -48,7 +48,7 @@
     els.forEach(function(el){el.classList.add('in')});
   }
 
-  /* MOBILE TARIFF TABS (1 SCREEN ON MOBILE, 3 COLUMNS ON DESKTOP) */
+  /* MOBILE TARIFF TABS */
   var pTabs=document.getElementById('p-tabs'),pGrid=document.getElementById('p-grid');
   if(pTabs&&pGrid){
     pGrid.classList.add('js-tabs');
@@ -69,16 +69,14 @@
     });
   }
 
-  /* REUSABLE CAROUSEL CONTROLLER */
-  function initCarousel(opts){
-    var track=document.getElementById(opts.trackId);
-    if(!track)return;
-    var slides=Array.prototype.slice.call(track.querySelectorAll(opts.slideSel));
-    if(!slides.length)return;
-    var prevBtn=document.getElementById(opts.prevId);
-    var nextBtn=document.getElementById(opts.nextId);
-    var countEl=document.getElementById(opts.countId);
-    var dotsEl=opts.dotsId?document.getElementById(opts.dotsId):null;
+  /* UNIFIED REVIEWS SLIDER */
+  var track=document.getElementById('rev-track');
+  if(track){
+    var slides=Array.prototype.slice.call(track.querySelectorAll('.rev-slide'));
+    var prevBtn=document.getElementById('rev-prev');
+    var nextBtn=document.getElementById('rev-next');
+    var countEl=document.getElementById('rev-count');
+    var dotsEl=document.getElementById('rev-dots');
     var cur=0;
     function stepSize(){return slides.length>1?(slides[1].offsetLeft-slides[0].offsetLeft):track.clientWidth}
     function updateUI(idx){
@@ -112,9 +110,6 @@
       },70);
     },{passive:true});
   }
-
-  initCarousel({trackId:'q-track',slideSel:'.q-card',prevId:'q-prev',nextId:'q-next',countId:'q-count'});
-  initCarousel({trackId:'shot-track',slideSel:'.shot-slide',prevId:'car-prev',nextId:'car-next',countId:'car-count',dotsId:'car-dots'});
 
   /* TICKET MODAL WITH VPN TIMEOUT FALLBACK */
   var modal=document.getElementById('tmodal'),frame=document.getElementById('tmodal-frame'),load=document.getElementById('tmodal-load'),mTitle=document.getElementById('tmodal-title'),mExt=document.getElementById('tmodal-ext'),mExtBtn=document.getElementById('tmodal-ext-btn'),vpnHint=document.getElementById('tmodal-vpn-hint');
