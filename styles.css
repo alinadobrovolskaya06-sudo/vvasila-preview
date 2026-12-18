@@ -233,7 +233,7 @@ section{position:relative;padding:clamp(56px,6.8vw,96px) 0;scroll-margin-top:68p
 .zx-hero{
   padding:0;
   background:
-    radial-gradient(ellipse 64% 58% at 50% 42%, #F1F2F5 0%, #E0E3E8 56%, #CFD3DA 100%);
+    radial-gradient(ellipse 64% 58% at 50% 42%, #D8DCE3 0%, #C2C8D3 56%, #ACB4C2 100%);
   position:relative;
   overflow:clip;
 }
@@ -261,7 +261,7 @@ section{position:relative;padding:clamp(56px,6.8vw,96px) 0;scroll-margin-top:68p
   font-size:clamp(118px,17.8vw,266px);
   line-height:.80;
   letter-spacing:-.02em;
-  background:linear-gradient(180deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.52) 96%);
+  background:linear-gradient(180deg,rgba(255,255,255,.98) 0%,rgba(255,255,255,.68) 96%);
   -webkit-background-clip:text;
   background-clip:text;
   color:transparent;
@@ -455,14 +455,14 @@ section{position:relative;padding:clamp(56px,6.8vw,96px) 0;scroll-margin-top:68p
    ====================================================================== */
 @media(max-width:860px){
   .zx-hero{
-    background:linear-gradient(180deg,#DFE2E7 0%,#EBEDF1 52%,#FFFFFF 54%,#FFFFFF 100%);
+    background:linear-gradient(180deg,#C5CBD6 0%,#D5DAE2 52%,#FFFFFF 54%,#FFFFFF 100%);
   }
   .zx-stage{
     min-height:0;
     max-height:none;
     height:clamp(420px,54svh,480px);
     padding:54px 0 0;
-    background:radial-gradient(ellipse 76% 64% at 50% 48%,#F3F4F6 0%,#DFE2E7 58%,#CDD1D9 100%);
+    background:radial-gradient(ellipse 76% 64% at 50% 48%,#D9DDE4 0%,#C2C8D3 58%,#ACB4C2 100%);
     align-items:flex-start;
   }
 
