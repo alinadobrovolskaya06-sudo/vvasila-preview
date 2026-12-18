@@ -16,11 +16,26 @@
     onScroll();
   }
 
-  /* BURGER MENU */
+  /* BURGER MENU + ACTIVE NAV SCROLL-SPY */
   var menu=document.getElementById('menu'),burger=document.getElementById('burger');
   if(menu&&burger){
     burger.addEventListener('click',function(){menu.classList.toggle('open')});
     menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open')})});
+  }
+  if(menu){
+    var navLinks=Array.prototype.slice.call(menu.querySelectorAll('a[href^="#"]'));
+    var navPairs=navLinks.map(function(a){
+      var el=document.querySelector(a.getAttribute('href'));
+      return el?{a:a,el:el}:null;
+    }).filter(Boolean);
+    function updateNavActive(){
+      if(!navPairs.length)return;
+      var y=window.scrollY+140,active=navPairs[0].a;
+      navPairs.forEach(function(p){if(p.el.offsetTop<=y)active=p.a});
+      navLinks.forEach(function(a){a.classList.toggle('active',a===active)});
+    }
+    window.addEventListener('scroll',updateNavActive,{passive:true});
+    updateNavActive();
   }
 
   /* SAFE SCROLL REVEAL */
@@ -46,6 +61,29 @@
     setTimeout(function(){els.forEach(reveal)},2500);
   } else {
     els.forEach(function(el){el.classList.add('in')});
+  }
+
+  /* URBANROCHA INTERACTIVE 01/07 PROGRAM SHOWCASE */
+  var urList=document.getElementById('ur-list');
+  if(urList){
+    var urRows=Array.prototype.slice.call(urList.querySelectorAll('.ur-row'));
+    var urCur=document.getElementById('ur-cur');
+    var urTitle=document.getElementById('ur-title');
+    var urDesc=document.getElementById('ur-desc');
+    var urPrev=document.getElementById('ur-prev');
+    var urNext=document.getElementById('ur-next');
+    var urIdx=0;
+    function setTopic(idx){
+      urIdx=(idx+urRows.length)%urRows.length;
+      urRows.forEach(function(r,i){r.classList.toggle('active',i===urIdx)});
+      var row=urRows[urIdx];
+      if(urCur)urCur.textContent=String(urIdx+1).padStart(2,'0');
+      if(urTitle)urTitle.textContent=row.querySelector('.ur-text strong').textContent;
+      if(urDesc)urDesc.textContent=row.querySelector('.ur-text span').textContent;
+    }
+    urRows.forEach(function(r,i){r.addEventListener('click',function(){setTopic(i)})});
+    if(urPrev)urPrev.addEventListener('click',function(){setTopic(urIdx-1)});
+    if(urNext)urNext.addEventListener('click',function(){setTopic(urIdx+1)});
   }
 
   /* MOBILE TARIFF TABS */
