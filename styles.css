@@ -256,7 +256,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   font-size:clamp(118px,17.8vw,266px);
   line-height:.80;
   letter-spacing:-.02em;
-  background:linear-gradient(180deg,rgba(36,75,135,.25) 0%,rgba(36,75,135,.08) 96%);
+  background:linear-gradient(180deg,#0E2750 0%,#1D4682 54%,rgba(43,90,160,.40) 100%);
   -webkit-background-clip:text;
   background-clip:text;
   color:transparent;
