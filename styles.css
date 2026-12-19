@@ -1,31 +1,32 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  /* Warm Festive New Year Champagne + Noble Burgundy + Apple Liquid Glass (ZERO cold blue, ZERO near-black) */
-  --wine-deep:#631624;
+  /* Winter Luxury: Carousel Ice-Blue Air (#AFC9EC / #E7F0FA) + Festive Velvet Burgundy Heart (#7E1F2E) */
+  --wine-deep:#621523;
   --wine:#7E1F2E;
   --wine-hi:#9A2B3E;
   --wine-soft:#B85B6B;
-  --bronze:#876148;
-  --champagne:#F5EDE5;
-  --champagne-2:#EDE1D5;
-  --ivory:#FAF7F3;
+  --steel:#466791;
+  --ice-sky:#AFC9EC;
+  --ice-bg:#E7F0FA;
+  --ice-bg-2:#DCE8F7;
+  --gallery:#F4F7FC;
   --white:#FFFFFF;
-  --ink:#24181B;
-  --ink2:#4A3A3E;
-  --muted:#78656A;
-  --line:rgba(36,24,27,.11);
-  --line-warm:rgba(126,31,46,.16);
-  --glass-bg:linear-gradient(135deg,rgba(255,255,255,.88) 0%,rgba(255,250,246,.66) 100%);
-  --glass-border:rgba(255,255,255,.94);
-  --glass-shadow:inset 0 1px 0 rgba(255,255,255,.98),0 16px 40px rgba(99,22,36,.07);
+  --ink:#1C2029;
+  --ink2:#3A4252;
+  --muted:#667285;
+  --line:rgba(28,32,41,.10);
+  --line-ice:rgba(70,103,145,.17);
+  --glass-bg:linear-gradient(135deg,rgba(255,255,255,.88) 0%,rgba(244,248,255,.66) 100%);
+  --glass-border:rgba(255,255,255,.95);
+  --glass-shadow:inset 0 1px 0 rgba(255,255,255,1),0 16px 40px rgba(46,82,132,.08);
   --max:1220px;
   /* Exact Carousel Brand Typography: Forum 400 + Montserrat 400/500/600 + Great Vibes 400 */
   --font-display:'Forum','Montserrat',Georgia,serif;
   --font-body:'Montserrat',-apple-system,BlinkMacSystemFont,sans-serif;
   --font-script:'Great Vibes',cursive;
 }
-html{scroll-behavior:smooth;background:var(--ivory);color:var(--ink);font-family:var(--font-body);font-weight:400;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
-body{overflow-x:clip;line-height:1.58;font-size:16px;font-weight:400;background:var(--ivory);color:var(--ink2)}
+html{scroll-behavior:smooth;background:var(--gallery);color:var(--ink);font-family:var(--font-body);font-weight:400;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+body{overflow-x:clip;line-height:1.58;font-size:16px;font-weight:400;background:var(--gallery);color:var(--ink2)}
 body.modal-open{overflow:hidden}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit}
@@ -39,18 +40,18 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 }
 
 /* ======================================================================
-   SURFACES — PORCELAIN WHITE / WARM IVORY / LUMINOUS CHAMPAGNE PEARL
+   SURFACES — SNOW WHITE / WINTER MIST / CAROUSEL SKY-ICE (#AFC9EC AIR)
    ====================================================================== */
 .surf-white{background:var(--white);color:var(--ink2)}
 .surf-gallery{
-  background:radial-gradient(ellipse 70% 55% at 88% 14%,rgba(232,208,190,.36) 0%,transparent 58%),
-             var(--ivory);
+  background:radial-gradient(ellipse 70% 55% at 88% 14%,rgba(175,201,236,.34) 0%,transparent 58%),
+             var(--gallery);
   color:var(--ink2);
 }
 .surf-ice{
-  background:radial-gradient(ellipse 68% 54% at 82% 14%,rgba(255,255,255,.78) 0%,transparent 56%),
-             radial-gradient(ellipse 56% 48% at 14% 86%,rgba(222,190,174,.32) 0%,transparent 54%),
-             linear-gradient(170deg,#F5ECE4 0%,#FAF5F0 54%,#EFE4D9 100%);
+  background:radial-gradient(ellipse 68% 54% at 82% 14%,rgba(255,255,255,.80) 0%,transparent 56%),
+             radial-gradient(ellipse 56% 48% at 14% 86%,rgba(175,201,236,.44) 0%,transparent 54%),
+             linear-gradient(170deg,#E6EFFA 0%,#F0F5FC 54%,#DFEBFA 100%);
   color:var(--ink2);
 }
 .surf-ice strong,.surf-ice b{color:var(--ink)}
@@ -63,14 +64,14 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 .js-rv .rv.in{opacity:1;transform:none}
 
 /* ======================================================================
-   MINIMAL APPLE FROSTED TOP NAVBAR (WARM CHAMPAGNE GLASS)
+   MINIMAL APPLE FROSTED TOP NAVBAR (WINTER SNOW GLASS + BURGUNDY HEART)
    ====================================================================== */
 .nav{
   position:fixed;top:0;left:0;right:0;z-index:80;
-  background:rgba(255,253,250,.82);
-  backdrop-filter:blur(26px) saturate(175%);
-  -webkit-backdrop-filter:blur(26px) saturate(175%);
-  border-bottom:1px solid rgba(36,24,27,.07);
+  background:rgba(255,255,255,.82);
+  backdrop-filter:blur(26px) saturate(180%);
+  -webkit-backdrop-filter:blur(26px) saturate(180%);
+  border-bottom:1px solid rgba(28,32,41,.07);
 }
 .nav-row{
   max-width:1360px;margin:0 auto;padding:0 clamp(18px,3.6vw,44px);
@@ -108,43 +109,43 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 .prog-tab.active{background:var(--wine);color:#fff}
 
 .nav-right{display:flex;align-items:center;gap:14px;flex:none}
-.nav-date{display:flex;flex-direction:column;line-height:1.18;text-align:left;padding-right:14px;border-right:1px solid rgba(36,24,27,.12)}
+.nav-date{display:flex;flex-direction:column;line-height:1.18;text-align:left;padding-right:14px;border-right:1px solid rgba(28,32,41,.12)}
 .nav-date small{font-size:10px;font-weight:500;color:var(--muted)}
 .nav-date span{font-size:11.8px;font-weight:600;color:var(--ink);white-space:nowrap}
 .nav-pill{
   display:inline-flex;align-items:center;justify-content:center;
   padding:8px 16px;border-radius:11px;
-  background:rgba(255,255,255,.88);
+  background:rgba(255,255,255,.90);
   backdrop-filter:blur(16px);
   border:1px solid rgba(126,31,46,.18);
-  box-shadow:0 4px 14px rgba(99,22,36,.06);
+  box-shadow:0 4px 14px rgba(46,82,132,.06);
   font-size:11.5px;font-weight:600;letter-spacing:.04em;color:var(--wine);
   transition:background .18s,color .18s,border-color .18s;white-space:nowrap;
 }
 .nav-pill:hover{background:var(--wine);border-color:var(--wine);color:#fff}
 .burger{
   display:none;width:38px;height:38px;border-radius:11px;
-  border:1px solid rgba(126,31,46,.15);
-  background:rgba(255,255,255,.88);
+  border:1px solid rgba(70,103,145,.16);
+  background:rgba(255,255,255,.90);
   align-items:center;justify-content:center;cursor:pointer;color:var(--ink);
 }
 @media(max-width:1100px){
   .menu{
     position:fixed;top:62px;left:0;right:0;
-    background:rgba(255,253,250,.96);
+    background:rgba(255,255,255,.96);
     backdrop-filter:blur(28px) saturate(180%);
     -webkit-backdrop-filter:blur(28px) saturate(180%);
     border-bottom:1px solid var(--line);
     flex-direction:column;align-items:flex-start;
     padding:18px 22px 24px;gap:12px;display:none;
-    box-shadow:0 20px 44px rgba(99,22,36,.12);
+    box-shadow:0 20px 44px rgba(46,82,132,.12);
   }
   .menu a.active::after{display:none}
   .menu.open{display:flex}
   .menu a{font-size:16px}
   .burger{display:inline-flex}
   .nav-date,.nav-pill{display:none}
-  .menu-switch-mob{display:inline-flex;padding:3px;border-radius:999px;border:1px solid var(--line);background:var(--ivory);margin-bottom:4px}
+  .menu-switch-mob{display:inline-flex;padding:3px;border-radius:999px;border:1px solid var(--line);background:var(--gallery);margin-bottom:4px}
 }
 @media(max-width:720px){
   .nav-row{height:54px;padding:0 16px}
@@ -174,7 +175,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 }
 
 /* ======================================================================
-   APPLE LIQUID GLASS PILL BUTTONS — NOBLE FESTIVE BURGUNDY & WARM GLASS
+   APPLE LIQUID GLASS PILL BUTTONS — FESTIVE BURGUNDY & WINTER GLASS
    ====================================================================== */
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:10px;
@@ -199,19 +200,19 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 .btn-navy:hover{background:linear-gradient(145deg,#A52D42 0%,#7E1F2E 100%);transform:translateY(-1px)}
 
 .btn-glass{
-  background:rgba(255,255,255,.76);
-  backdrop-filter:blur(22px) saturate(160%);
-  -webkit-backdrop-filter:blur(22px) saturate(160%);
+  background:rgba(255,255,255,.78);
+  backdrop-filter:blur(22px) saturate(170%);
+  -webkit-backdrop-filter:blur(22px) saturate(170%);
   color:var(--ink);
-  border:1px solid rgba(126,31,46,.18);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.94),0 8px 22px rgba(99,22,36,.06);
+  border:1px solid rgba(70,103,145,.18);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.96),0 8px 22px rgba(46,82,132,.07);
 }
 .btn-glass:hover{background:#fff;transform:translateY(-1px)}
 
 .btn-white-pill{
   background:rgba(255,255,255,.96);color:var(--wine-deep);
   border:1px solid #fff;padding-right:7px;
-  box-shadow:0 10px 24px rgba(36,24,27,.14);
+  box-shadow:0 10px 24px rgba(28,32,41,.16);
 }
 .btn-white-pill .arr{
   width:32px;height:32px;border-radius:50%;
@@ -221,11 +222,11 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 .btn-white-pill:hover{background:#fff;transform:translateY(-1px)}
 
 /* ======================================================================
-   1. HERO — WARM FESTIVE CHAMPAGNE APPLE STUDIO + UNIFIED «ДЕЛО № 2027» TITLE
+   1. HERO — CAROUSEL SKY-ICE STUDIO + UNIFIED BURGUNDY «ДЕЛО № 2027»
    ====================================================================== */
 .zx-hero{
   padding:0;
-  background:radial-gradient(ellipse 72% 62% at 50% 40%,#FFFFFF 0%,#F9F4EE 56%,#EFE4D9 100%);
+  background:radial-gradient(ellipse 72% 62% at 50% 38%,#FFFFFF 0%,#F0F5FC 56%,#DFEAF8 100%);
   position:relative;
   overflow:clip;
 }
@@ -239,16 +240,16 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   overflow:hidden;
 }
 
-/* SOFT WARM CHAMPAGNE HORIZON GLOW AT BASE OF PORTRAIT SO UNIFIED TITLE SHINES CRISP */
+/* SOFT SNOW-ICE HORIZON GLOW AT BASE OF PORTRAIT SO UNIFIED TITLE SHINES CRISP */
 .zx-stage::after{
   content:"";
   position:absolute;left:0;right:0;bottom:0;height:210px;
-  background:linear-gradient(180deg,rgba(247,241,234,0) 0%,rgba(247,241,234,.72) 52%,rgba(243,234,225,.96) 100%);
+  background:linear-gradient(180deg,rgba(240,245,252,0) 0%,rgba(235,243,252,.72) 52%,rgba(227,237,250,.96) 100%);
   pointer-events:none;
   z-index:4;
 }
 
-/* UNIFIED SINGLE-LINE MONUMENTAL EVENT TITLE (NOT SPLIT!) */
+/* UNIFIED SINGLE-LINE MONUMENTAL EVENT TITLE IN NOBLE FESTIVE BURGUNDY */
 .zx-bg-word{
   position:absolute;
   left:50%;
@@ -268,10 +269,10 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   pointer-events:none;
   user-select:none;
   white-space:nowrap;
-  filter:drop-shadow(0 8px 22px rgba(255,250,245,.92));
+  filter:drop-shadow(0 8px 22px rgba(255,255,255,.94));
 }
 
-/* LARGE SCULPTURAL CENTERED PORTRAIT — WARM-TONED & SOFTLY FEATHERED AT LOWER EDGE */
+/* LARGE SCULPTURAL CENTERED PORTRAIT — CRISP B&W FEATHERED INTO SNOW-ICE */
 .zx-portrait{
   position:absolute;
   left:50%;
@@ -287,7 +288,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 .zx-portrait img{
   height:100%;width:auto;max-width:none;
   object-fit:contain;object-position:bottom center;
-  filter:contrast(1.04) brightness(1.02) sepia(.06);
+  filter:contrast(1.04) brightness(1.02);
   -webkit-mask-image:linear-gradient(to bottom,#000 72%,rgba(0,0,0,.35) 90%,transparent 100%);
   mask-image:linear-gradient(to bottom,#000 72%,rgba(0,0,0,.35) 90%,transparent 100%);
 }
@@ -340,7 +341,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 .zx-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
 .zx-btns .btn{min-height:46px}
 
-/* RIGHT EDGE — FROSTED WARM LIQUID GLASS DATE CARD + RIGHT NOTE */
+/* RIGHT EDGE — FROSTED WINTER GLASS DATE CARD + RIGHT NOTE */
 .zx-right{
   display:flex;
   flex-direction:column;
@@ -352,11 +353,11 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 .zx-glass-card{
   width:min(100%,350px);
   border-radius:24px;
-  background:linear-gradient(135deg,rgba(255,255,255,.80) 0%,rgba(255,250,245,.50) 100%);
-  backdrop-filter:blur(28px) saturate(170%);
-  -webkit-backdrop-filter:blur(28px) saturate(170%);
-  border:1px solid rgba(255,255,255,.94);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 18px 42px rgba(99,22,36,.09);
+  background:linear-gradient(135deg,rgba(255,255,255,.84) 0%,rgba(240,246,255,.54) 100%);
+  backdrop-filter:blur(28px) saturate(175%);
+  -webkit-backdrop-filter:blur(28px) saturate(175%);
+  border:1px solid rgba(255,255,255,.95);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 18px 42px rgba(46,82,132,.10);
   padding:11px;
   display:grid;
   grid-template-columns:132px 1fr;
@@ -366,11 +367,11 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 }
 .zx-glass-card:hover{
   transform:translateY(-3px);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 24px 52px rgba(99,22,36,.14);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 24px 52px rgba(46,82,132,.15);
 }
-/* WIDE FESTIVE WINE SQUIRCLE — WARM, NOBLE, NEVER BLACK */
+/* WIDE FESTIVE WINE SQUIRCLE — WARM VELVET ACCENT IN FROSTED SKY GLASS */
 .zx-card-tile{
-  background:linear-gradient(155deg,#96273A 0%,#6A1726 100%);
+  background:linear-gradient(155deg,#96273A 0%,#681725 100%);
   border-radius:17px;
   min-height:112px;
   padding:14px 18px;
@@ -402,7 +403,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 .zx-right-lbl{font-size:12.2px;font-weight:600;color:var(--ink);margin-bottom:7px}
 .zx-right-note p{font-size:14px;font-weight:400;line-height:1.54;color:var(--ink2)}
 
-/* BRIGHT FROSTED CHAMPAGNE GLASS BAR AT BOTTOM (DESKTOP ONLY) */
+/* BRIGHT FROSTED WINTER GLASS BAR AT BOTTOM (DESKTOP ONLY) */
 .zx-bottom-bar{
   position:absolute;
   left:clamp(16px,3.2vw,42px);
@@ -411,11 +412,11 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   z-index:6;
   height:50px;
   border-radius:999px;
-  background:linear-gradient(135deg,rgba(255,255,255,.86) 0%,rgba(249,243,236,.72) 100%);
+  background:linear-gradient(135deg,rgba(255,255,255,.86) 0%,rgba(238,245,255,.70) 100%);
   backdrop-filter:blur(26px) saturate(180%);
   -webkit-backdrop-filter:blur(26px) saturate(180%);
-  border:1px solid rgba(255,255,255,.94);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 14px 36px rgba(99,22,36,.09);
+  border:1px solid rgba(255,255,255,.95);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 14px 36px rgba(46,82,132,.10);
   padding:0 clamp(18px,2.4vw,30px);
   display:flex;align-items:center;justify-content:space-between;gap:12px;
   color:var(--ink);font-size:13.2px;font-weight:500;
@@ -433,23 +434,23 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 }
 
 /* ======================================================================
-   MOBILE HERO — WARM FESTIVE STAGE + UNIFIED «ДЕЛО № 2027» + ZERO OVERLAP
+   MOBILE HERO — WINTER SKY GLASS + UNIFIED BURGUNDY «ДЕЛО № 2027»
    ====================================================================== */
 @media(max-width:860px){
   .zx-hero{
-    background:linear-gradient(180deg,#FAF5F0 0%,#FFFFFF 55%,#FFFFFF 100%);
+    background:linear-gradient(180deg,#F2F7FD 0%,#FFFFFF 55%,#FFFFFF 100%);
   }
   .zx-stage{
     min-height:0;
     max-height:none;
     height:clamp(378px,49svh,440px);
     padding:54px 0 0;
-    background:radial-gradient(ellipse 76% 64% at 50% 44%,#FFFFFF 0%,#F9F3EC 58%,#EFE4D8 100%);
+    background:radial-gradient(ellipse 76% 64% at 50% 44%,#FFFFFF 0%,#EFF5FC 58%,#DFEBFA 100%);
     align-items:flex-start;
   }
   .zx-stage::after{
     height:126px;
-    background:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(252,248,244,.78) 56%,#FFFFFF 100%);
+    background:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(246,250,255,.80) 56%,#FFFFFF 100%);
   }
 
   /* LARGE SCULPTURAL CENTERED PORTRAIT — SOFTLY FEATHERED ABOVE UNIFIED TITLE */
@@ -501,10 +502,8 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   .zx-card-tile span{font-size:19px;line-height:1}
   .zx-card-tile small{font-size:9.2px;letter-spacing:.06em}
 
-  /* HIDE BOTTOM BAR ON MOBILE */
   .zx-bottom-bar{display:none}
 
-  /* MOBILE COPY BELOW STAGE — SEAMLESSLY CONTINUES FROM UNIFIED TITLE */
   .zx-mob-copy{
     display:flex;flex-direction:column;gap:10px;
     padding-top:4px;padding-bottom:24px;background:var(--white);
@@ -524,14 +523,14 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 }
 
 /* ======================================================================
-   2. ORIGIN — WARM LUMINOUS CHAMPAGNE MANIFESTO + BALANCED 2-PHOTO DIPTYCH
+   2. ORIGIN — LUMINOUS CAROUSEL SKY-ICE MANIFESTO + BALANCED 2-PHOTO DIPTYCH
    ====================================================================== */
 .az-manifesto{
   padding:clamp(54px,6.5vw,92px) 0;
   background:
     radial-gradient(ellipse 66% 52% at 50% 6%,rgba(255,255,255,.82) 0%,transparent 58%),
-    radial-gradient(ellipse 48% 44% at 16% 86%,rgba(222,190,174,.34) 0%,transparent 54%),
-    linear-gradient(172deg,#F6EEE6 0%,#FAF6F1 54%,#F0E5DA 100%);
+    radial-gradient(ellipse 48% 44% at 16% 86%,rgba(175,201,236,.44) 0%,transparent 54%),
+    linear-gradient(172deg,#E7F0FA 0%,#F1F6FC 54%,#E0ECFA 100%);
   color:var(--ink2);overflow:clip;
 }
 
@@ -575,7 +574,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 .az-photo{
   border-radius:18px;overflow:hidden;
   aspect-ratio:4/4.3;
-  background:#EFE6DC;
+  background:#E5EEF9;
 }
 .az-photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
 
@@ -602,18 +601,18 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 .who-photo-col{position:sticky;top:86px}
 .who-photo-card{
   position:relative;border-radius:26px;overflow:hidden;
-  box-shadow:0 22px 52px rgba(99,22,36,.10);
+  box-shadow:0 22px 52px rgba(46,82,132,.11);
 }
 .who-photo-card img{width:100%;aspect-ratio:4/4.9;object-fit:cover;object-position:center 20%}
 .nx-link-cta{
   position:absolute;left:14px;right:14px;bottom:14px;
   display:flex;align-items:center;justify-content:space-between;gap:10px;
   padding:11px 12px 11px 18px;border-radius:999px;
-  background:linear-gradient(135deg,rgba(255,255,255,.88) 0%,rgba(255,250,246,.66) 100%);
+  background:linear-gradient(135deg,rgba(255,255,255,.88) 0%,rgba(244,248,255,.66) 100%);
   backdrop-filter:blur(26px) saturate(180%);
   -webkit-backdrop-filter:blur(26px) saturate(180%);
-  border:1px solid rgba(255,255,255,.94);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.98),0 14px 30px rgba(99,22,36,.14);
+  border:1px solid rgba(255,255,255,.95);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.98),0 14px 30px rgba(46,82,132,.14);
   font-size:14px;font-weight:500;color:var(--ink);
   transition:transform .2s,background .2s;
 }
@@ -662,7 +661,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
    4. TOPICS — CLEAN AIRY EDITORIAL CHAPTER LIST (ALL 7 QUESTIONS AT ONCE)
    ====================================================================== */
 .topics-sec{
-  background:radial-gradient(ellipse 70% 55% at 85% 18%,rgba(232,208,190,.34) 0%,transparent 58%),var(--ivory);
+  background:radial-gradient(ellipse 70% 55% at 85% 18%,rgba(175,201,236,.34) 0%,transparent 58%),var(--gallery);
   color:var(--ink);
 }
 .topics-sheet{
@@ -712,7 +711,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   .topics-cta .btn{width:100%;justify-content:space-between;padding-left:20px}
 }
 
-/* REFORMA FORMAT — WARM APPLE LIQUID GLASS BENTO GRID */
+/* REFORMA FORMAT — WINTER SKY-ICE + BLUSH-WINE FROSTED GLASS BENTO */
 .ed-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .ed-cell{
   border-radius:24px;padding:24px 22px;
@@ -724,28 +723,28 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   display:flex;flex-direction:column;justify-content:space-between;gap:12px;
 }
 .ed-cell.tint-blue{
-  background:linear-gradient(155deg,rgba(196,158,124,.16) 0%,rgba(255,252,248,.86) 100%);
-  border:1px solid rgba(135,97,72,.20);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.94),0 16px 38px rgba(99,22,36,.07);
+  background:linear-gradient(155deg,rgba(175,201,236,.30) 0%,rgba(255,255,255,.86) 100%);
+  border:1px solid rgba(130,168,216,.34);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.96),0 16px 38px rgba(46,82,132,.08);
   color:var(--ink);
 }
 .ed-cell.tint-red{
-  background:linear-gradient(155deg,rgba(126,31,46,.09) 0%,rgba(255,252,250,.86) 100%);
+  background:linear-gradient(155deg,rgba(126,31,46,.08) 0%,rgba(255,255,255,.88) 100%);
   border:1px solid rgba(126,31,46,.18);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.94),0 16px 38px rgba(126,31,46,.07);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.96),0 16px 38px rgba(126,31,46,.07);
   color:var(--ink);
 }
-.ed-cell.ed-photo{padding:0;border:0;border-radius:24px;overflow:hidden;min-height:220px;max-height:270px;box-shadow:0 18px 40px rgba(99,22,36,.10)}
+.ed-cell.ed-photo{padding:0;border:0;border-radius:24px;overflow:hidden;min-height:220px;max-height:270px;box-shadow:0 18px 40px rgba(46,82,132,.10)}
 .ed-cell.ed-photo img{width:100%;height:100%;object-fit:cover;object-position:center 22%}
 .ed-idx{font-family:var(--font-display);font-size:21px;color:var(--wine);display:flex;justify-content:space-between}
-.ed-cell.tint-blue .ed-idx{color:var(--bronze)}
+.ed-cell.tint-blue .ed-idx{color:var(--steel)}
 .ed-cell h3{font-family:var(--font-display);font-weight:400;font-size:24px;line-height:1.16;color:var(--ink);margin-bottom:6px}
 .ed-cell p{font-size:15px;line-height:1.52;color:var(--ink2)}
 @media(max-width:920px){.ed-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:680px){.ed-grid{grid-template-columns:1fr;gap:12px}.ed-cell.ed-photo{display:none}}
 
 /* ======================================================================
-   5. RESULTS — LUMINOUS 3 + 2 WARM CHAMPAGNE APPLE LIQUID GLASS BENTO
+   5. RESULTS — LUMINOUS 3 + 2 SKY-ICE CRYSTAL LIQUID GLASS BENTO
    ====================================================================== */
 .res-bento{
   display:grid;
@@ -756,17 +755,17 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   grid-column:span 2;
   border-radius:24px;
   padding:26px 24px;
-  background:linear-gradient(135deg,rgba(255,255,255,.92) 0%,rgba(255,252,248,.74) 100%);
+  background:linear-gradient(135deg,rgba(255,255,255,.92) 0%,rgba(248,251,255,.76) 100%);
   backdrop-filter:blur(26px) saturate(170%);
   -webkit-backdrop-filter:blur(26px) saturate(170%);
   border:1px solid rgba(255,255,255,.96);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 16px 38px rgba(99,22,36,.07);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 16px 38px rgba(46,82,132,.07);
   display:flex;flex-direction:column;justify-content:space-between;gap:16px;
 }
 .res-card.wide{grid-column:span 3}
 .res-card.accent-card{
-  background:linear-gradient(150deg,rgba(126,31,46,.08) 0%,rgba(255,252,249,.86) 100%);
-  border-color:rgba(126,31,46,.18);
+  background:linear-gradient(150deg,rgba(175,201,236,.32) 0%,rgba(255,255,255,.86) 100%);
+  border-color:rgba(130,168,216,.38);
 }
 .res-num{
   font-family:var(--font-display);font-weight:400;
@@ -805,7 +804,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 }
 
 /* ======================================================================
-   6. PRICES — PORCELAIN + FESTIVE BURGUNDY FLAGSHIP + CHAMPAGNE SATIN VIP
+   6. PRICES — SNOW WHITE + BURGUNDY VELVET FLAGSHIP + SKY-ICE SATIN VIP
    ====================================================================== */
 .p-tabs{display:none}
 .p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
@@ -819,25 +818,25 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   padding:clamp(24px,2.8vw,34px);
   display:flex;flex-direction:column;justify-content:space-between;
 }
-/* FEATURED CENTER FLAGSHIP — NOBLE FESTIVE BURGUNDY */
+/* FEATURED CENTER FLAGSHIP — NOBLE FESTIVE BURGUNDY VELVET */
 .p-col.p-navy{
   background:radial-gradient(circle at 80% 10%,rgba(220,114,132,.28) 0%,transparent 56%),
-             linear-gradient(155deg,#8F2436 0%,#6B1726 100%);
+             linear-gradient(155deg,#8F2436 0%,#681725 100%);
   color:#fff;border:1px solid rgba(255,255,255,.32);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.34),0 26px 56px rgba(107,23,38,.22);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.34),0 26px 56px rgba(104,23,37,.22);
   transform:translateY(-8px);
 }
-/* VIP 80 000 ₽ — WARM CHAMPAGNE-GOLD SATIN (LIGHT, LUXURIOUS, ZERO NEAR-BLACK!) */
+/* VIP 80 000 ₽ — FROSTED SKY-ICE SATIN (CAROUSEL #AFC9EC GLOW + BURGUNDY ACCENTS!) */
 .p-col.p-burgundy{
-  background:radial-gradient(circle at 82% 10%,rgba(255,255,255,.72) 0%,transparent 54%),
-             linear-gradient(155deg,#F6ECE1 0%,#EADAC9 100%);
+  background:radial-gradient(circle at 82% 10%,rgba(255,255,255,.80) 0%,transparent 54%),
+             linear-gradient(155deg,#EAF2FC 0%,#D7E6F8 100%);
   color:var(--ink);
-  border:1px solid rgba(135,97,72,.26);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.94),0 20px 46px rgba(135,97,72,.13);
+  border:1px solid rgba(118,158,208,.36);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.96),0 20px 46px rgba(46,82,132,.12);
 }
 .p-tag{font-size:12px;font-weight:600;color:var(--wine);margin-bottom:10px}
 .p-col.p-navy .p-tag{color:#FADDE2}
-.p-col.p-burgundy .p-tag{color:var(--bronze)}
+.p-col.p-burgundy .p-tag{color:var(--steel)}
 .p-name{font-family:var(--font-display);font-weight:400;font-size:clamp(28px,2.6vw,34px);color:var(--ink);line-height:1.1}
 .p-col.p-navy .p-name{color:#fff}
 .p-desc{font-size:14.6px;font-weight:400;color:var(--muted);margin-top:8px;min-height:44px;line-height:1.48}
@@ -848,10 +847,10 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 .p-col.p-burgundy .p-price{color:var(--wine-deep)}
 .p-list{list-style:none;border-top:1px solid var(--line);margin-bottom:22px}
 .p-col.p-navy .p-list{border-top-color:rgba(255,255,255,.22)}
-.p-col.p-burgundy .p-list{border-top-color:rgba(135,97,72,.22)}
+.p-col.p-burgundy .p-list{border-top-color:rgba(70,103,145,.20)}
 .p-list li{padding:11px 0;border-bottom:1px solid var(--line);font-size:14.8px;font-weight:400;color:var(--ink2);line-height:1.46}
 .p-col.p-navy .p-list li{border-bottom-color:rgba(255,255,255,.18);color:rgba(255,255,255,.95)}
-.p-col.p-burgundy .p-list li{border-bottom-color:rgba(135,97,72,.18);color:var(--ink)}
+.p-col.p-burgundy .p-list li{border-bottom-color:rgba(70,103,145,.16);color:var(--ink)}
 .p-btn{width:100%;min-height:48px;justify-content:space-between;padding-left:20px}
 
 @media(max-width:960px){
@@ -877,7 +876,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   .p-tab.active{background:var(--wine);color:#fff;box-shadow:0 6px 18px rgba(126,31,46,.22)}
   .p-tab.active strong,.p-tab.active span{color:#fff}
   .p-tab.active[data-tone="navy"]{background:var(--wine)}
-  .p-tab.active[data-tone="burgundy"]{background:var(--bronze)}
+  .p-tab.active[data-tone="burgundy"]{background:var(--steel)}
 
   .p-grid{grid-template-columns:1fr;gap:0}
   .p-col{padding:22px 20px;border-radius:24px}
@@ -896,13 +895,13 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 .rev-head-row .sec-title{margin:0}
 .car-ctrl{
   display:inline-flex;align-items:center;gap:6px;flex:none;
-  padding:4px;border-radius:999px;background:var(--ivory);border:1px solid var(--line);
+  padding:4px;border-radius:999px;background:var(--gallery);border:1px solid var(--line);
 }
 .car-btn{
   width:38px;height:38px;border-radius:50%;
   border:1px solid rgba(255,255,255,.94);background:rgba(255,255,255,.92);
   display:grid;place-items:center;cursor:pointer;font-size:15px;color:var(--ink);
-  box-shadow:0 4px 12px rgba(99,22,36,.07);transition:background .18s,color .18s;
+  box-shadow:0 4px 12px rgba(46,82,132,.08);transition:background .18s,color .18s;
 }
 .car-btn:hover{background:var(--wine);color:#fff;border-color:var(--wine)}
 .car-count{font-size:13px;font-weight:600;color:var(--ink2);min-width:48px;text-align:center}
@@ -918,19 +917,19 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 
 .rev-slide{
   flex:0 0 calc((100% - 32px) / 3);scroll-snap-align:start;
-  background:linear-gradient(145deg,#FAF6F2 0%,#F2EAE2 100%);
-  border:1px solid rgba(126,31,46,.09);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.96),0 12px 30px rgba(99,22,36,.05);
+  background:linear-gradient(145deg,#F6F9FD 0%,#EAF1FA 100%);
+  border:1px solid rgba(70,103,145,.11);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.96),0 12px 30px rgba(46,82,132,.06);
   border-radius:24px;padding:18px;
   display:flex;align-items:center;justify-content:center;
 }
 .rev-slide.rev-shot img{
   width:100%;height:auto;max-height:360px;object-fit:contain;
-  border-radius:16px;box-shadow:0 8px 24px rgba(99,22,36,.08);
+  border-radius:16px;box-shadow:0 8px 24px rgba(46,82,132,.08);
 }
 
 .car-dots{display:flex;justify-content:center;gap:6px;margin-top:12px;flex-wrap:wrap}
-.car-dot{width:14px;height:3.5px;border-radius:99px;border:0;background:rgba(126,31,46,.20);cursor:pointer;transition:background .2s,width .2s}
+.car-dot{width:14px;height:3.5px;border-radius:99px;border:0;background:rgba(126,31,46,.22);cursor:pointer;transition:background .2s,width .2s}
 .car-dot.active{width:28px;background:var(--wine)}
 @media(max-width:960px){.rev-slide{flex:0 0 calc((100% - 16px) / 2)}}
 @media(max-width:640px){.rev-slide{flex:0 0 90%;padding:16px}}
@@ -952,7 +951,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 }
 .f-stat strong{display:block;font-family:var(--font-display);font-weight:400;font-size:clamp(38px,3.8vw,50px);color:var(--wine);line-height:.95}
 .f-stat span{display:block;font-size:14px;font-weight:400;color:var(--ink2);line-height:1.4;margin-top:6px}
-.founder-photo img{width:100%;aspect-ratio:4/4.3;object-fit:cover;object-position:center 15%;border-radius:26px;box-shadow:0 22px 52px rgba(99,22,36,.12)}
+.founder-photo img{width:100%;aspect-ratio:4/4.3;object-fit:cover;object-position:center 15%;border-radius:26px;box-shadow:0 22px 52px rgba(46,82,132,.12)}
 
 .creds-hair{
   list-style:none;
@@ -984,7 +983,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   margin-top:clamp(28px,3.6vw,44px);padding-top:clamp(24px,3.2vw,36px);border-top:1px solid var(--line);
 }
 .diptych-pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.diptych-pics img{width:100%;aspect-ratio:4/4.2;object-fit:cover;object-position:center 20%;border-radius:20px;box-shadow:0 14px 34px rgba(99,22,36,.10)}
+.diptych-pics img{width:100%;aspect-ratio:4/4.2;object-fit:cover;object-position:center 20%;border-radius:20px;box-shadow:0 14px 34px rgba(46,82,132,.10)}
 .diptych h3{font-family:var(--font-display);font-weight:400;font-size:clamp(26px,2.8vw,34px);color:var(--ink);line-height:1.12}
 .diptych p{font-size:15.2px;font-weight:400;color:var(--ink2);line-height:1.56;margin-top:10px}
 .guest-line{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
@@ -1006,7 +1005,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 }
 
 /* ======================================================================
-   9. CONTACTS & FOOTER — WARM CHAMPAGNE FINALE (SOULFUL & AIRY)
+   9. CONTACTS & FOOTER — LUMINOUS SKY-ICE FINALE + BURGUNDY SIGNATURE
    ====================================================================== */
 .contacts-split{
   display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(24px,4.5vw,60px);align-items:start;
@@ -1020,10 +1019,10 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   font-family:var(--font-script);font-size:clamp(30px,3.2vw,42px);
   color:var(--wine);margin-top:14px;display:block;
 }
-.c-rows{border-top:1px solid var(--line-warm)}
+.c-rows{border-top:1px solid var(--line-ice)}
 .c-line{
   display:grid;grid-template-columns:.42fr 1fr 22px;align-items:center;
-  gap:12px;padding:15px 0;border-bottom:1px solid var(--line-warm);
+  gap:12px;padding:15px 0;border-bottom:1px solid var(--line-ice);
   transition:border-color .18s;
 }
 .c-line:hover{border-bottom-color:var(--wine)}
@@ -1041,7 +1040,7 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   .c-arr{font-size:14px}
 }
 
-.foot{background:#EFE4D9;border-top:1px solid var(--line-warm);padding:20px 0 84px;font-size:13px;color:var(--muted)}
+.foot{background:#DFEBFA;border-top:1px solid var(--line-ice);padding:20px 0 84px;font-size:13px;color:var(--muted)}
 .foot-row{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
 .policy-btn{border:0;background:transparent;color:var(--wine);font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .policy-btn:hover{color:var(--ink)}
@@ -1052,11 +1051,11 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
   .dock{
     display:flex;position:fixed;bottom:10px;left:12px;right:12px;z-index:85;
     border-radius:999px;
-    background:linear-gradient(135deg,rgba(255,255,255,.88) 0%,rgba(255,250,245,.66) 100%);
+    background:linear-gradient(135deg,rgba(255,255,255,.88) 0%,rgba(240,246,255,.68) 100%);
     backdrop-filter:blur(28px) saturate(180%);
     -webkit-backdrop-filter:blur(28px) saturate(180%);
-    border:1px solid rgba(255,255,255,.94);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.98),0 14px 34px rgba(99,22,36,.16);
+    border:1px solid rgba(255,255,255,.95);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.98),0 14px 34px rgba(46,82,132,.16);
     padding:6px;
     transform:translateY(140%);transition:transform .28s cubic-bezier(.22,1,.36,1);
   }
@@ -1065,15 +1064,15 @@ section{position:relative;padding:clamp(54px,6.5vw,92px) 0;scroll-margin-top:68p
 }
 
 /* MODALS */
-.tmodal{position:fixed;inset:0;z-index:120;background:rgba(36,24,27,.52);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;align-items:center;justify-content:center;padding:clamp(10px,2vw,20px);opacity:0;pointer-events:none;transition:opacity .24s}
+.tmodal{position:fixed;inset:0;z-index:120;background:rgba(28,32,41,.52);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;align-items:center;justify-content:center;padding:clamp(10px,2vw,20px);opacity:0;pointer-events:none;transition:opacity .24s}
 .tmodal.open{opacity:1;pointer-events:auto}
 .tmodal[hidden]{display:none}
-.tmodal-box{width:100%;max-width:740px;height:min(88vh,740px);background:#fff;border-radius:26px;border:1px solid rgba(255,255,255,.92);box-shadow:0 32px 80px rgba(36,24,27,.26);overflow:hidden;display:flex;flex-direction:column}
+.tmodal-box{width:100%;max-width:740px;height:min(88vh,740px);background:#fff;border-radius:26px;border:1px solid rgba(255,255,255,.92);box-shadow:0 32px 80px rgba(28,32,41,.26);overflow:hidden;display:flex;flex-direction:column}
 .tmodal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 20px;border-bottom:1px solid var(--line)}
 .tmodal-title{font-size:14px;font-weight:600;color:var(--ink)}
 .tmodal-actions{display:flex;align-items:center;gap:12px}
 .tmodal-ext{font-size:13px;font-weight:500;color:var(--wine);text-decoration:underline}
-.tmodal-close{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--ivory);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.tmodal-close{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--gallery);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center}
 .tmodal-close:hover{background:var(--wine);border-color:var(--wine);color:#fff}
 .tmodal-body{position:relative;flex:1;background:#fff}
 .tmodal-body iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
