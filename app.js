@@ -19,8 +19,27 @@
   /* BURGER MENU + ACTIVE NAV SCROLL-SPY */
   var menu=document.getElementById('menu'),burger=document.getElementById('burger');
   if(menu&&burger){
-    burger.addEventListener('click',function(){menu.classList.toggle('open')});
-    menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open')})});
+    var mobileNav=window.matchMedia('(max-width:1100px)');
+    function setMenuOpen(open){
+      open=Boolean(open&&mobileNav.matches);
+      menu.classList.toggle('open',open);
+      burger.setAttribute('aria-expanded',open?'true':'false');
+      burger.setAttribute('aria-label',open?'Закрыть меню':'Открыть меню');
+    }
+    setMenuOpen(false);
+    burger.addEventListener('click',function(){setMenuOpen(!menu.classList.contains('open'))});
+    menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenuOpen(false)})});
+    document.addEventListener('click',function(e){
+      if(menu.classList.contains('open')&&!menu.contains(e.target)&&!burger.contains(e.target))setMenuOpen(false);
+    });
+    window.addEventListener('keydown',function(e){
+      if(e.key==='Escape'&&menu.classList.contains('open')){
+        setMenuOpen(false);
+        burger.focus();
+      }
+    });
+    window.addEventListener('resize',function(){if(!mobileNav.matches)setMenuOpen(false)});
+    window.addEventListener('pageshow',function(){setMenuOpen(false)});
   }
   if(menu){
     var navLinks=Array.prototype.slice.call(menu.querySelectorAll('a[href^="#"]'));
